@@ -1,4 +1,125 @@
 {
-  "updated": "2026-12-04T08:50:20.211Z",
-  "items": []
+  "updated": "2026-12-04T17:37:36.966Z",
+  "items": [
+    {
+      "title": "Canada Unemployment Rate Drops to 6.4% in November",
+      "outlet": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlNRZUF1dk52MUJFUXQzcl84UEh0QW5NX0dhem9ZR1gyYW5CaXN0S1lMN3NkdmhrRmhTU2Y0SDh4S0ZRbDRWc1pRel9FNjV1dU5HZE5GX1BnR1g0Um04SV9IOU5yZnZPT2g3YkxONnpsRk9VS2MteGZjUEtNbDlLeE80ZS1xNkJzSmQ1X3BGOW1RZC1hbWc?oc=5",
+      "pubDate": "2026-12-04T16:44:00.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "Canada’s unemployment drops to 6.4%, rate hike nearly certain",
+      "outlet": "The Real Economy Blog",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXVyelV6cUxlMmxzMmttRG5IT1lKd0YwVmliWUZVQVZWNG43RF9wMlpXcUpXRk41Q25ORmxwQnlnSHloVm5TTGhDOGkteWNqUTE4b2M1U21NVVFoVWIwSXlLZDB0Z0F6cHgxRUltM1ZDR2U3NHRHMUt3Qml5QTdqNXVrN1B4ejltUlR1Q2dYRUtnY0k?oc=5",
+      "pubDate": "2026-12-04T16:19:31.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTJucFZHbTRZMW1fMHMxdzNWVXViOWdQdV9mMUFtcUZTdVRWeFBQNGpVRi10U2ZvV2o0Zlptcjlwc2UwZjZZYzJJMEVvc1FKcm1IVEcwcXczam5pRndXUGV2dGRNVERvN3gzeDV0ZXBKamkxakVVV0hvQzBUVDZmWTNB?oc=5",
+      "pubDate": "2026-12-04T16:04:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTJucFZHbTRZMW1fMHMxdzNWVXViOWdQdV9mMUFtcUZTdVRWeFBQNGpVRi10U2ZvV2o0Zlptcjlwc2UwZjZZYzJJMEVvc1FKcm1IVEcwcXczam5pRndXUGV2dGRNVERvN3gzeDV0ZXBKamkxakVVV0hvQzBUVDZmWTNB?oc=5",
+      "pubDate": "2026-12-04T16:04:08.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "Canadians back domestic auto manufacturing",
+      "outlet": "Canadian Auto Dealer",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWk0TVZxaGpLbDFiVVk0cnk0RkVsZ05iWEl5WThnWWc0LXdXQ1pWRHJlWHg3bDA2WVowcmdWZGlYeG40a3o2V1JCazE5VXVvUlMzUUczOTU0UFNpZFVjejNjejRRQTVGTnU5bFJTOE1rSloyejNVbnROZmRIaHBzT0kzVTRXeDg3?oc=5",
+      "pubDate": "2026-12-04T15:04:58.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Canada's unemployment rate falls to 6.4 per cent",
+      "outlet": "Canadian HR Reporter",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckZkNWd4N2tqd0hjWHJzc2oxRzd0OHB3Y0lfWWloLUdDZWtxMTR4aWlVYXBYR1JsbzdQMnhvS0tMaW45bC1FcFVYLXlmblBFc25GM3JUUVdyOHNBREp3SkcwX0FpX2tHejJiS011Ri1Od0I0TXJhM3dUbk0tN0VoTUxYeTIwWkd3eThscm1SOHdYNXBIS0VWN25vYlNscHdaZ2F6NXVDTXdfR3RnNDI4R242OXZ1dHEt?oc=5",
+      "pubDate": "2026-12-04T13:46:08.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "These Two Calgary Pipeline Companies are Eyeing Growth as Profits Soar",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGFNQ041UXk1SURLRG1XUURHY1dkQWJpTzNTajBNTHAyeVQ1czdmdzVRbW5sN1Z3OU5UOHBBeDNnYkY2VHZDX2ZveUxGZHk4M00wTHJXN2RNeE13T1hCWnFuTEpYM0FEaEdCVEczRWozTzhzT0lmMmFCb1Y5S0E5ODFBR3pBQWQ4T2J4WVV0TmRabzh1b1hObUlyT2k1aXR6b1E?oc=5",
+      "pubDate": "2026-12-04T13:05:25.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "HonestReporting Canada finally slapped down by CRA",
+      "outlet": "Canadian Dimension",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzZsSkppcFJoR2pUV3dpMEZHZjZYTFF0cU80dzN5MXNxcjA0YklBTmdjZ3pscjF6dHU1TWx4WU5TbU80U3JwTFpMemZQbFdYdHhqX2R2TVJ5RE5sV3VPb0lQbjA3SEdyTlBqZWhkVTlrUEwwUkJUN29HaGRQaFdmVkJEdXZ0WFc0a1FQNGpQZWJrcGdna2RaNndB?oc=5",
+      "pubDate": "2026-12-04T08:33:31.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "2026 Federal Budget: Canada Growth Incentive To Promote Investment In Canadian Businesses",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWG1jLUZMVk0zRjBpek92V2pOR2s0UzBORDVvQldxTFJTY0lSV2NCUGpKTjNZQzlpc1R2OFRlR3Nhd0JXT0pacmtIb0YxeFpwTFlMMEk4OFRJVG1yV2Vjc0VXU1JQRjdPYkJGNWFzV25iQ3pvRjZXSzRwZWJRLUtQYldiVks4aEpaUzlGTlBTQVdDcjFTQmZuVzJXSGZSX2QzOGgwZFNyTjhDdmIyRUVFckRkdnpreVZzRU5jNklsXzJJTVJ0TWtDa2Fha19JOE00MWRZ?oc=5",
+      "pubDate": "2026-12-03T10:21:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Our Response to the New West Coast Pipeline",
+      "outlet": "Canadian Chamber of Commerce",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WTXhSRm1rZHZpSGJ5SlZGeHUzODFuemd0YUFuZXlCMTRTMTBiSTk2b1dSTW1ZZWUxVE4zeEFvZ2RFWUpObExPMkwyMC1XR0RFVEh0bDYzOGVuZ29HUGtWOEJDcjJWZThIN2NUQW00R1pYTFZsYlhndWpVSlk?oc=5",
+      "pubDate": "2026-12-02T19:18:47.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
+      "outlet": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYk52bXp3d1pvTGhueEpBZHlWZml4MjloLWwxNlNMZUJsaXhQUG1oWllwN0xSZ1NPT2JCbnM1RUlNcVh2V2w1bnpmVzc4RWV6Mm56ZV9Ud1lhaC1aTHhaY2FzR2xSLVZPYzQxZmRmUHlPTGk3UXQ2X2IxQkJFNHQydUp5ZURhem9WV3pvcVliZzVmNVJGS2tpbVl4ZVAxSmRLV1FER1ZVcGdwWmVSN2J4eGg3QTM2MHV3SXRUSUVB?oc=5",
+      "pubDate": "2026-12-02T16:00:32.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
+      "outlet": "Investigative Journalism Foundation",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wbGFVVW10QWJXMTBBYjY5Y1plRGhUVm12Q3RhalpfY3FFWEpJM09mM3d3c3NLdUdkWXR5Y3BGVHRIQjhLNDdRYVRYRkZXelMwOHhWMWNPY0ZEcjc1M3pWUWVCQ2Jsd3JpLWFwQzlpTllIVnZHakNoX0lwemFCdw?oc=5",
+      "pubDate": "2026-11-30T19:32:10.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBcWN1a2k2dUlkcUl3QzNzSHpUb251eXpfUHo1SDAtLWhTbmtTeFlVQnFTdjUtVUNnbm1XTFN5RTZSODdJVXk0YzhqdDdPdmVBRUozSU9ZM0kyaUIwZXZFeHRqdVBaN2RWTTJnbUxR?oc=5",
+      "pubDate": "2026-11-30T18:08:04.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
+      "outlet": "Future of Good",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhY0gtZzcyT3R1ajVjVm9FMUZGN0p5eWRKTktEZmRhZWl0dGl6eGxkS1Z6a1BxZ3N4TXFCb3lDNG9GeER0TVJvQUdab2NWX0dlbWZPWWlsVFdJNXF3TVBhRm5vdUFXUmxkRFRnOWtjTG5TckNyQ1F2eDBMUQ?oc=5",
+      "pubDate": "2026-11-30T16:44:58.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Canadian GDP growth slows in Q3 but underlying demand remains resilient",
+      "outlet": "RBC",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlItR3dPVjk0OFNPaGdBTHdPYWpvSWNzMDFkUWhwZkd2Z3NyR2VPUWRjWUViQW5UX0ZZcURmakZsaDBHbEdfZExRNFlWVDR6VkxFYzJsZXUxZFJBTTctdlJjcDlQMWNhSmVJNzNjcTdPZEVpbVlzcnU1Z085cGFHRThTb1R3S3FnbllHYXhqbUhKQVlmUkdLRE05T0UyTE5EeFZSSWRFNFAyeVZHTDhianJDd0NGeVlBd1Fob1pOOEZYeS05LURTeGNCMXUySS13T2c?oc=5",
+      "pubDate": "2026-11-30T14:33:14.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    }
+  ]
 }
