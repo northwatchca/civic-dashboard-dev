@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-05T00:27:37.612Z",
+  "updated": "2026-12-05T08:40:54.227Z",
   "items": [
+    {
+      "title": "Budget 2026",
+      "outlet": "CPAC",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JeG95MlNWMHR1el9QdlMxVlJqbjJVRGtvT09fdklaR1gyRHFhTUlZa3ZPQVY2WjJ2bTd4MkM0MkZhNWNwM2g0TW5WMWRSVmxrakEwYWdR?oc=5",
+      "pubDate": "2026-12-05T03:18:58.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
     {
       "title": "UPDATE: CRA now says it hasn’t suspended pro-Israel media ‘watchdog’ charity",
       "outlet": "Future of Good",
@@ -8,14 +16,6 @@
       "pubDate": "2026-12-04T22:29:08.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "How Canada can turn its paper pipelines into the real thing",
-      "outlet": "Financial Post",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1N5R2xyX19hUi1tZlNmMHVDaEhLUHFzS0tGYlFHeEhobjREY2lUbG1BQk5LWmNMRGxpMG5tOVJmTG9PYXo3cWRJc3U2QzJPeDc5UDFPSHBwU3QwS3RzdWRzRkNaVUhrX1o3N3o0Skp1OXZNcDRTcVpzXzhGSzI3WGVjNUMyR3piQzB6NkxXYjRERHV5bGFDcEhn?oc=5",
-      "pubDate": "2026-12-04T20:13:06.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
     },
     {
       "title": "Canada's unemployment rate falls to 6.4 per cent",
@@ -30,30 +30,14 @@
       "outlet": "BNN Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHhEV3BCa2VGYnZfUDVhbDl3X0syMHlyelZxRG5zYTRRMERZRlU4bEFwY01mM0prUDVIM3NZNFNlU3BNZ1hTUHItN055Q2swbWNhdUxDNlFBZmtnT2w3SDlZQXZoejdpeVFMdXFDc1picFJ2bldudll3Z1BqQ19pVDZWUldUM2tWTllZRjRpc2U5ZGZaRGlFZ2tUOWVNU0ExWHlzejFIaWNnbWc2VUpDaVQ0c1lmTWtZd1A5ams5UGJmT0R4V3dpZ1lBZDM2Ty13R0dv?oc=5",
       "pubDate": "2026-12-04T18:06:27.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
     },
     {
       "title": "Inflation worries driving BoC and Fed interest rate hikes",
       "outlet": "RBC",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2FiVnk4dkNHM2ZaUlZQdVNPYmxNc0R3a0F3WVlNQ2NKZ0EtM1pBQXVxYnpOREFzRnZzV3JxdVpJRVFQR18wS2ZfLW1MUWJibjZrSi1XVzJ0b3RpYXBYZjQ3aFlhYzhqTng2RmJ5WUhwN3lDWUZCczJ5alFocDBGZ1BZUzl0T2x5enJaTXhzQUlMb0tvNGNfMzMxOEwxSkRjdmlLZG1yU2I1Tl9h?oc=5",
       "pubDate": "2026-12-04T16:57:55.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Map 1 Unemployment rate by province and territory, November 2026",
-      "outlet": "Statistique Canada",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VVGhJZHctUkJHUmQzRFFqS2YwbnBONGRKQ3Yzam1fYWt2S2VjRVlrSVg3UXRDU1gyNzE0dGpyQmRJMVZxTl9zQURua2hNVDByVXE3SE1rbTF4QV8td0d1aWpMUEd1MDhGakdBbGZLQWxUcEc1LW1vZDFB?oc=5",
-      "pubDate": "2026-12-04T16:45:12.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Budget 2026",
-      "outlet": "CPAC",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JeG95MlNWMHR1el9QdlMxVlJqbjJVRGtvT09fdklaR1gyRHFhTUlZa3ZPQVY2WjJ2bTd4MkM0MkZhNWNwM2g0TW5WMWRSVmxrakEwYWdR?oc=5",
-      "pubDate": "2026-12-04T16:44:03.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
     },
@@ -82,28 +66,44 @@
       "categoryLabel": "Taxes"
     },
     {
-      "title": "Canadians back domestic auto manufacturing",
-      "outlet": "Canadian Auto Dealer",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWk0TVZxaGpLbDFiVVk0cnk0RkVsZ05iWEl5WThnWWc0LXdXQ1pWRHJlWHg3bDA2WVowcmdWZGlYeG40a3o2V1JCazE5VXVvUlMzUUczOTU0UFNpZFVjejNjejRRQTVGTnU5bFJTOE1rSloyejNVbnROZmRIaHBzT0kzVTRXeDg3?oc=5",
-      "pubDate": "2026-12-04T15:04:58.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "HonestReporting Canada finally slapped down by CRA",
-      "outlet": "Canadian Dimension",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzZsSkppcFJoR2pUV3dpMEZHZjZYTFF0cU80dzN5MXNxcjA0YklBTmdjZ3pscjF6dHU1TWx4WU5TbU80U3JwTFpMemZQbFdYdHhqX2R2TVJ5RE5sV3VPb0lQbjA3SEdyTlBqZWhkVTlrUEwwUkJUN29HaGRQaFdmVkJEdXZ0WFc0a1FQNGpQZWJrcGdna2RaNndB?oc=5",
-      "pubDate": "2026-12-04T08:33:31.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
       "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
       "outlet": "EnergyNow",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTBmMHByOUlmc2ZzQXJPT3gtV0lxUU9hN3ozV050ZUQ5U1ZiakhKYWt6bk9nLWsxajRleEdERmd0cHppSHhzeDRuWmpiSDNzLUo5TkFRalpZV0Q0MVJkZlJrb2lzYUtQVkVYTlVJd0xTcUp0U0oyZ0MzX2FGd2hqdzRObnpPUnlJQWc?oc=5",
       "pubDate": "2026-12-04T00:43:11.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
+      "outlet": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE9iNzhwX1hpbENuckhoMTVPSXExUngweTNQNjM4YlZTUjBJQmFUWTZKSzdPSmZtSTNmZUJtWWpveW53bkFsbHlOMVNMS01KamdIUnJUTHpOZ3VOMzQwQnZTVUxxRExDREVHSlFER203RWR5YlhUdFNNbFFlSGRoTFFudVNqLURKMUxTTjAwWURPMy1aNWFhZGd4ZkhtU0Z4eE13c0NqdW1qd2FNb0JkYmlPS2hmSkdE?oc=5",
+      "pubDate": "2026-12-03T21:48:06.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "CRA shares 2027 federal income tax brackets",
+      "outlet": "MoneySense",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhYVpBdjZPNUxMSloyLUx2c1Raa21oMlBfSVNnckk4OFpGUXdnZzFIMHpLa0NJWHZfSjdpNEZXRzJPR2h5NEJDTHJ0LUhGZlJGUmNTdkd2WnRuOFNkeE9TVm5RNWpxNEU?oc=5",
+      "pubDate": "2026-12-03T21:00:47.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "2026 Federal Budget: Canada Growth Incentive To Promote Investment In Canadian Businesses",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWG1jLUZMVk0zRjBpek92V2pOR2s0UzBORDVvQldxTFJTY0lSV2NCUGpKTjNZQzlpc1R2OFRlR3Nhd0JXT0pacmtIb0YxeFpwTFlMMEk4OFRJVG1yV2Vjc0VXU1JQRjdPYkJGNWFzV25iQ3pvRjZXSzRwZWJRLUtQYldiVks4aEpaUzlGTlBTQVdDcjFTQmZuVzJXSGZSX2QzOGgwZFNyTjhDdmIyRUVFckRkdnpreVZzRU5jNklsXzJJTVJ0TWtDa2Fha19JOE00MWRZ?oc=5",
+      "pubDate": "2026-12-03T10:21:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Our Response to the New West Coast Pipeline",
+      "outlet": "Canadian Chamber of Commerce",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WTXhSRm1rZHZpSGJ5SlZGeHUzODFuemd0YUFuZXlCMTRTMTBiSTk2b1dSTW1ZZWUxVE4zeEFvZ2RFWUpObExPMkwyMC1XR0RFVEh0bDYzOGVuZ29HUGtWOEJDcjJWZThIN2NUQW00R1pYTFZsYlhndWpVSlk?oc=5",
+      "pubDate": "2026-12-02T19:18:47.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
     },
     {
       "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
