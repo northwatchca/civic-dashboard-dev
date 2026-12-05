@@ -1,11 +1,43 @@
 {
-  "updated": "2026-12-05T08:40:54.227Z",
+  "updated": "2026-12-05T17:39:30.963Z",
   "items": [
+    {
+      "title": "London’s unemployment rate drops in November",
+      "outlet": "CTV News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmJTdnF5bkNlaEVyZ1daYkEyUkRiYTVfZnhfZVdoYkhxYnFhc05GdEg0by0yckhlVDhxNVVsbVlyZF9YSV9OekhBSFUtSGc2OEhyX24yRVNsa1lnY0lGLWhlOHc1b3FmaFU0WVRJVnVFX0hISldtM3lpcEI0cS1KUld5RDZydHdT?oc=5",
+      "pubDate": "2026-12-05T15:56:51.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "What to expect from December's Bank of Canada interest rate update",
+      "outlet": "Daily Hive",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85TWF1eDFQRFk4VUZUQ3JOaXpvQnBXUUJPcHdidjh6c1FCNFhhSDRfOGlidFYwOEY4NG5JVmJMMWZzUGF5cFhXNmdxQjhqeTlLcHEzY3VPcnpsRTFtT0t5QnNGZjluc3ptYUc0Ulhzc3dTNG5Ed3VvWnQxWQ?oc=5",
+      "pubDate": "2026-12-05T13:00:00.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Top Five Reasons a New West Coast Oil Pipeline is in Canada’s National Interest",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDQtZmI3SlNIdmR3RlNWYWdKWWlEZkNtTU5tNUFIVFFrbDdnRU9peUtPZGpWOVpvMGVYTE5EZlZFa3l5UE5tWjJna2RnbUxvRmdMb1o3NlhnbTV6dVkzNDZjWDcwelFnck9xWWlsZTBvX2k2UThpTTl6YWxCT2xweUxhMVhId1NyRGhLOENfS2Q5eVZxSzVzVnJFVlNPZ3BQWGFWLW9NX295dDlB?oc=5",
+      "pubDate": "2026-12-05T12:31:29.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "LNG Canada’s black smoke problem",
+      "outlet": "Vancouver Sun",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvZ1VDX0trMzk3em1tTDlCTnFSWUM5VktQa3BHemNIZFI5cUhocjZnWGlEOHNqVk9VZVpfMVNGR0d6dDhKMm82Wm5JUWJvTWhyNzhMeGgwNXVobkRnOFk0dHF5U3Z1b09Na1JCaXk5QlFxVmFnVFN3dW9B?oc=5",
+      "pubDate": "2026-12-05T09:51:02.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
     {
       "title": "Budget 2026",
       "outlet": "CPAC",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JeG95MlNWMHR1el9QdlMxVlJqbjJVRGtvT09fdklaR1gyRHFhTUlZa3ZPQVY2WjJ2bTd4MkM0MkZhNWNwM2g0TW5WMWRSVmxrakEwYWdR?oc=5",
-      "pubDate": "2026-12-05T03:18:58.000Z",
+      "pubDate": "2026-12-05T07:31:15.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
     },
@@ -26,14 +58,6 @@
       "categoryLabel": "Labour & Inequality"
     },
     {
-      "title": "Bank of Canada set for rate hike after November broke ‘ugly streak’ for jobs: BMO",
-      "outlet": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHhEV3BCa2VGYnZfUDVhbDl3X0syMHlyelZxRG5zYTRRMERZRlU4bEFwY01mM0prUDVIM3NZNFNlU3BNZ1hTUHItN055Q2swbWNhdUxDNlFBZmtnT2w3SDlZQXZoejdpeVFMdXFDc1picFJ2bldudll3Z1BqQ19pVDZWUldUM2tWTllZRjRpc2U5ZGZaRGlFZ2tUOWVNU0ExWHlzejFIaWNnbWc2VUpDaVQ0c1lmTWtZd1A5ams5UGJmT0R4V3dpZ1lBZDM2Ty13R0dv?oc=5",
-      "pubDate": "2026-12-04T18:06:27.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
       "title": "Inflation worries driving BoC and Fed interest rate hikes",
       "outlet": "RBC",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2FiVnk4dkNHM2ZaUlZQdVNPYmxNc0R3a0F3WVlNQ2NKZ0EtM1pBQXVxYnpOREFzRnZzV3JxdVpJRVFQR18wS2ZfLW1MUWJibjZrSi1XVzJ0b3RpYXBYZjQ3aFlhYzhqTng2RmJ5WUhwN3lDWUZCczJ5alFocDBGZ1BZUzl0T2x5enJaTXhzQUlMb0tvNGNfMzMxOEwxSkRjdmlLZG1yU2I1Tl9h?oc=5",
@@ -48,22 +72,6 @@
       "pubDate": "2026-12-04T16:44:00.000Z",
       "category": "labour-inequality",
       "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Trans Mountain CEO Says US Trade Rift Adds Urgency to Canada’s Oil Pipeline Plan",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3dENXlTMzc5Vm05MGt5MmVoT1ZFSEpwQ2lMSlc4d1FyZko5UV93WUpHTnRONE9hbVdNd3FCZWlsYWlLcEZUSERzWTg5dTllSkJHY0Zvc2FNZjRvT2dadnMyWGFBaTNUOFU1SmE3THhqbHk5cVdMaWJTdWo1a2pzWnc2YlhHbE9aclE0dllnTGhfWHhzZ0hjUXhKbDZGUkN3alQ0WEFwR01OcUJMblE?oc=5",
-      "pubDate": "2026-12-04T16:02:00.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "Here’s what you need to know about the new 2027 tax numbers",
-      "outlet": "Financial Post",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUxaRzM2WmhDRUF1S2xlcE42Q09xdFBHdHhTWGpiOHBHZGZIRnUtVkhTVlZBeXNsLTZ6eWRZX0FleXVoX1pWNm90a1BqcGRodHhkVHFTaEhkWnk4UzN6aG5RR21UWFFXaFUxeHF2YkJTOEdsTmRpcXJVV0RmSnpIX0g5T0t2ajVQdmxTUW84VTZHcTBYdW5ESGljQ2NfOFZ2NDdqQw?oc=5",
-      "pubDate": "2026-12-04T15:33:45.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
     },
     {
       "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
@@ -90,28 +98,20 @@
       "categoryLabel": "Taxes"
     },
     {
-      "title": "2026 Federal Budget: Canada Growth Incentive To Promote Investment In Canadian Businesses",
-      "outlet": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWG1jLUZMVk0zRjBpek92V2pOR2s0UzBORDVvQldxTFJTY0lSV2NCUGpKTjNZQzlpc1R2OFRlR3Nhd0JXT0pacmtIb0YxeFpwTFlMMEk4OFRJVG1yV2Vjc0VXU1JQRjdPYkJGNWFzV25iQ3pvRjZXSzRwZWJRLUtQYldiVks4aEpaUzlGTlBTQVdDcjFTQmZuVzJXSGZSX2QzOGgwZFNyTjhDdmIyRUVFckRkdnpreVZzRU5jNklsXzJJTVJ0TWtDa2Fha19JOE00MWRZ?oc=5",
-      "pubDate": "2026-12-03T10:21:08.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Our Response to the New West Coast Pipeline",
-      "outlet": "Canadian Chamber of Commerce",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WTXhSRm1rZHZpSGJ5SlZGeHUzODFuemd0YUFuZXlCMTRTMTBiSTk2b1dSTW1ZZWUxVE4zeEFvZ2RFWUpObExPMkwyMC1XR0RFVEh0bDYzOGVuZ29HUGtWOEJDcjJWZThIN2NUQW00R1pYTFZsYlhndWpVSlk?oc=5",
-      "pubDate": "2026-12-02T19:18:47.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
       "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
       "outlet": "Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYk52bXp3d1pvTGhueEpBZHlWZml4MjloLWwxNlNMZUJsaXhQUG1oWllwN0xSZ1NPT2JCbnM1RUlNcVh2V2w1bnpmVzc4RWV6Mm56ZV9Ud1lhaC1aTHhaY2FzR2xSLVZPYzQxZmRmUHlPTGk3UXQ2X2IxQkJFNHQydUp5ZURhem9WV3pvcVliZzVmNVJGS2tpbVl4ZVAxSmRLV1FER1ZVcGdwWmVSN2J4eGg3QTM2MHV3SXRUSUVB?oc=5",
       "pubDate": "2026-12-02T16:00:32.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
+    },
+    {
+      "title": "How to file taxes in Canada: basics and checklist guide",
+      "outlet": "Wealthsimple",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXWF85SnliS01LUWpudk5jM182UE56UXpSXy1mSVRKdFo1clJVMm90MEZzQjl5Q0pORm1CZGhrazhPWDNCelhwam9McV9RN3JLYm50SlA5TE9nMllIS3lTZEV0U3d3a2ZPc1gzZkNKQVdqR0ZmM0x4Mm4xVzVPUnM3RzE4ZEFyMWd3?oc=5",
+      "pubDate": "2026-12-01T08:00:00.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     },
     {
       "title": "Canadian GDP growth slows in Q3 but underlying demand remains resilient",
