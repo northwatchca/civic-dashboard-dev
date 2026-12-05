@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-05T17:39:30.963Z",
+  "updated": "2026-12-05T23:41:41.535Z",
   "items": [
-    {
-      "title": "London’s unemployment rate drops in November",
-      "outlet": "CTV News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmJTdnF5bkNlaEVyZ1daYkEyUkRiYTVfZnhfZVdoYkhxYnFhc05GdEg0by0yckhlVDhxNVVsbVlyZF9YSV9OekhBSFUtSGc2OEhyX24yRVNsa1lnY0lGLWhlOHc1b3FmaFU0WVRJVnVFX0hISldtM3lpcEI0cS1KUld5RDZydHdT?oc=5",
-      "pubDate": "2026-12-05T15:56:51.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
     {
       "title": "What to expect from December's Bank of Canada interest rate update",
       "outlet": "Daily Hive",
@@ -16,6 +8,14 @@
       "pubDate": "2026-12-05T13:00:00.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "MOVING CANADA FORWARD: An Argument for the West Coast Oil Pipeline",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWUljMTBGb3NsU1EyajdGY25vUGlWOVMtX1c2MmZQTHRXanBEYkttajdwUjBYMThlREMwWmNwbUNkMEdKSFRpSDVaVTBzaG9BMGJtSHBFMWJJU0VPNnNRMkRrVlBJYnhDSURfNUlYXzNwUGNqaVFrYkN4WFphMzJXYmIzQURpVktESGNyX3lUbE9PdThUdlo0a212OA?oc=5",
+      "pubDate": "2026-12-05T12:58:30.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
     },
     {
       "title": "Top Five Reasons a New West Coast Oil Pipeline is in Canada’s National Interest",
@@ -42,14 +42,6 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "UPDATE: CRA now says it hasn’t suspended pro-Israel media ‘watchdog’ charity",
-      "outlet": "Future of Good",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1Ribm80dUN5UU56Y3JkRVFKbWNOV1FWMjdDV0E4UTVoUWRBd3IxTnFIUzF0bk1aQlRfOWxjR2EtNDgySzNKUzRzOWFmSU5JVkdldUVXZnRKa1dMRWxFanZCYllFS3FvR2lYMGQtUURGVHlEVkZiMjRYU3VHa1B6bGpDaWtDa0N4Z1hJQW8yTko4WEp0TmFFWWRYWmJ5dw?oc=5",
-      "pubDate": "2026-12-04T22:29:08.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
       "title": "Canada's unemployment rate falls to 6.4 per cent",
       "outlet": "Canadian HR Reporter",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckZkNWd4N2tqd0hjWHJzc2oxRzd0OHB3Y0lfWWloLUdDZWtxMTR4aWlVYXBYR1JsbzdQMnhvS0tMaW45bC1FcFVYLXlmblBFc25GM3JUUVdyOHNBREp3SkcwX0FpX2tHejJiS011Ri1Od0I0TXJhM3dUbk0tN0VoTUxYeTIwWkd3eThscm1SOHdYNXBIS0VWN25vYlNscHdaZ2F6NXVDTXdfR3RnNDI4R242OXZ1dHEt?oc=5",
@@ -70,6 +62,14 @@
       "outlet": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlNRZUF1dk52MUJFUXQzcl84UEh0QW5NX0dhem9ZR1gyYW5CaXN0S1lMN3NkdmhrRmhTU2Y0SDh4S0ZRbDRWc1pRel9FNjV1dU5HZE5GX1BnR1g0Um04SV9IOU5yZnZPT2g3YkxONnpsRk9VS2MteGZjUEtNbDlLeE80ZS1xNkJzSmQ1X3BGOW1RZC1hbWc?oc=5",
       "pubDate": "2026-12-04T16:44:00.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTJucFZHbTRZMW1fMHMxdzNWVXViOWdQdV9mMUFtcUZTdVRWeFBQNGpVRi10U2ZvV2o0Zlptcjlwc2UwZjZZYzJJMEVvc1FKcm1IVEcwcXczam5pRndXUGV2dGRNVERvN3gzeDV0ZXBKamkxakVVV0hvQzBUVDZmWTNB?oc=5",
+      "pubDate": "2026-12-04T16:04:08.000Z",
       "category": "labour-inequality",
       "categoryLabel": "Labour & Inequality"
     },
@@ -98,18 +98,10 @@
       "categoryLabel": "Taxes"
     },
     {
-      "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
-      "outlet": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYk52bXp3d1pvTGhueEpBZHlWZml4MjloLWwxNlNMZUJsaXhQUG1oWllwN0xSZ1NPT2JCbnM1RUlNcVh2V2w1bnpmVzc4RWV6Mm56ZV9Ud1lhaC1aTHhaY2FzR2xSLVZPYzQxZmRmUHlPTGk3UXQ2X2IxQkJFNHQydUp5ZURhem9WV3pvcVliZzVmNVJGS2tpbVl4ZVAxSmRLV1FER1ZVcGdwWmVSN2J4eGg3QTM2MHV3SXRUSUVB?oc=5",
-      "pubDate": "2026-12-02T16:00:32.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "How to file taxes in Canada: basics and checklist guide",
-      "outlet": "Wealthsimple",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXWF85SnliS01LUWpudk5jM182UE56UXpSXy1mSVRKdFo1clJVMm90MEZzQjl5Q0pORm1CZGhrazhPWDNCelhwam9McV9RN3JLYm50SlA5TE9nMllIS3lTZEV0U3d3a2ZPc1gzZkNKQVdqR0ZmM0x4Mm4xVzVPUnM3RzE4ZEFyMWd3?oc=5",
-      "pubDate": "2026-12-01T08:00:00.000Z",
+      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
+      "outlet": "Future of Good",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhY0gtZzcyT3R1ajVjVm9FMUZGN0p5eWRKTktEZmRhZWl0dGl6eGxkS1Z6a1BxZ3N4TXFCb3lDNG9GeER0TVJvQUdab2NWX0dlbWZPWWlsVFdJNXF3TVBhRm5vdUFXUmxkRFRnOWtjTG5TckNyQ1F2eDBMUQ?oc=5",
+      "pubDate": "2026-11-30T16:44:58.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
     },
@@ -120,6 +112,14 @@
       "pubDate": "2026-11-30T14:33:14.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "UPDATE: CRA now says it hasn’t suspended pro-Israel media ‘watchdog’ charity",
+      "outlet": "Investigative Journalism Foundation",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wbGFVVW10QWJXMTBBYjY5Y1plRGhUVm12Q3RhalpfY3FFWEpJM09mM3d3c3NLdUdkWXR5Y3BGVHRIQjhLNDdRYVRYRkZXelMwOHhWMWNPY0ZEcjc1M3pWUWVCQ2Jsd3JpLWFwQzlpTllIVnZHakNoX0lwemFCdw?oc=5",
+      "pubDate": "2026-11-30T13:34:36.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     }
   ]
 }
