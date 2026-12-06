@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:59:42.744Z",
+  "updated": "2026-12-06T22:17:52.770Z",
   "items": [
     {
       "title": "PBI-Canada Analysis: Arms exports, human rights and the Defence, Security and Resilience Bank (DSRB)",
@@ -38,14 +38,6 @@
       "outlet": "EnergyNow",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDQtZmI3SlNIdmR3RlNWYWdKWWlEZkNtTU5tNUFIVFFrbDdnRU9peUtPZGpWOVpvMGVYTE5EZlZFa3l5UE5tWjJna2RnbUxvRmdMb1o3NlhnbTV6dVkzNDZjWDcwelFnck9xWWlsZTBvX2k2UThpTTl6YWxCT2xweUxhMVhId1NyRGhLOENfS2Q5eVZxSzVzVnJFVlNPZ3BQWGFWLW9NX295dDlB?oc=5",
       "pubDate": "2026-12-05T12:31:29.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "Fact Focus: A look at Trump’s misleading claims as he renews calls to build the Keystone XL pipeline",
-      "outlet": "CTV News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNN2xqcm1zR3dJTHp1b2diNlcyTWVTbnFENEF1UVBEM0NDY2dLcHVFR2hqeFFUM1V3LWVDNEZQMHpDa090ZHNqSl9jam1Zb1VzeDVUU2ViX3RvNXF2WHcyXzBlMEg0RHg5ZWRiSVdjQl93S1E1a3BxdlFCQ0RVcWo0NGpURndXR0toRUhwZWthOWZqazg2UzVTRFVKeXJJR0xnZjJRSXI1Z2dadWI0Q1pkVXo3OTgyc3lEQ3d3eTQ1ckM0YmtmNjdkSGR3S1BjbEdEVkZPaDJn?oc=5",
-      "pubDate": "2026-12-05T03:34:00.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
     },
@@ -90,8 +82,16 @@
       "categoryLabel": "Taxes"
     },
     {
+      "title": "Our Response to the New West Coast Pipeline",
+      "outlet": "Canadian Chamber of Commerce",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WTXhSRm1rZHZpSGJ5SlZGeHUzODFuemd0YUFuZXlCMTRTMTBiSTk2b1dSTW1ZZWUxVE4zeEFvZ2RFWUpObExPMkwyMC1XR0RFVEh0bDYzOGVuZ29HUGtWOEJDcjJWZThIN2NUQW00R1pYTFZsYlhndWpVSlk?oc=5",
+      "pubDate": "2026-12-02T19:18:47.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
       "title": "Enbridge CEO Wants In on Canada’s Pacific Link Pipeline If the Numbers Work",
-      "outlet": "Bloomberg.com",
+      "outlet": "Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYk52bXp3d1pvTGhueEpBZHlWZml4MjloLWwxNlNMZUJsaXhQUG1oWllwN0xSZ1NPT2JCbnM1RUlNcVh2V2w1bnpmVzc4RWV6Mm56ZV9Ud1lhaC1aTHhaY2FzR2xSLVZPYzQxZmRmUHlPTGk3UXQ2X2IxQkJFNHQydUp5ZURhem9WV3pvcVliZzVmNVJGS2tpbVl4ZVAxSmRLV1FER1ZVcGdwWmVSN2J4eGg3QTM2MHV3SXRUSUVB?oc=5",
       "pubDate": "2026-12-02T16:00:32.000Z",
       "category": "resources",
@@ -106,18 +106,18 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
-      "outlet": "Future of Good",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhY0gtZzcyT3R1ajVjVm9FMUZGN0p5eWRKTktEZmRhZWl0dGl6eGxkS1Z6a1BxZ3N4TXFCb3lDNG9GeER0TVJvQUdab2NWX0dlbWZPWWlsVFdJNXF3TVBhRm5vdUFXUmxkRFRnOWtjTG5TckNyQ1F2eDBMUQ?oc=5",
-      "pubDate": "2026-11-30T16:44:58.000Z",
+      "title": "How to file taxes in Canada: basics and checklist guide",
+      "outlet": "Wealthsimple",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXWF85SnliS01LUWpudk5jM182UE56UXpSXy1mSVRKdFo1clJVMm90MEZzQjl5Q0pORm1CZGhrazhPWDNCelhwam9McV9RN3JLYm50SlA5TE9nMllIS3lTZEV0U3d3a2ZPc1gzZkNKQVdqR0ZmM0x4Mm4xVzVPUnM3RzE4ZEFyMWd3?oc=5",
+      "pubDate": "2026-12-01T08:00:00.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
     },
     {
-      "title": "UPDATE: CRA now says it hasn’t suspended pro-Israel media ‘watchdog’ charity",
-      "outlet": "Investigative Journalism Foundation",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wbGFVVW10QWJXMTBBYjY5Y1plRGhUVm12Q3RhalpfY3FFWEpJM09mM3d3c3NLdUdkWXR5Y3BGVHRIQjhLNDdRYVRYRkZXelMwOHhWMWNPY0ZEcjc1M3pWUWVCQ2Jsd3JpLWFwQzlpTllIVnZHakNoX0lwemFCdw?oc=5",
-      "pubDate": "2026-11-30T13:34:36.000Z",
+      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
+      "outlet": "Future of Good",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhY0gtZzcyT3R1ajVjVm9FMUZGN0p5eWRKTktEZmRhZWl0dGl6eGxkS1Z6a1BxZ3N4TXFCb3lDNG9GeER0TVJvQUdab2NWX0dlbWZPWWlsVFdJNXF3TVBhRm5vdUFXUmxkRFRnOWtjTG5TckNyQ1F2eDBMUQ?oc=5",
+      "pubDate": "2026-11-30T16:44:58.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
     }
