@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-06T22:17:52.770Z",
+  "updated": "2026-12-07T03:56:15.870Z",
   "items": [
-    {
-      "title": "PBI-Canada Analysis: Arms exports, human rights and the Defence, Security and Resilience Bank (DSRB)",
-      "outlet": "Peace Brigades International-Canada",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPS2h1SFMtMDhLVzhIbl9sUzZYUTRYR3F0U09rMU1aLWptdEdNMlhwYS16Qy01TWRuY0U2UTB0NGFFTjF4QkpKS3NxTWhvOE95UERtNFVsTWxKS3A3M3VHdTNQVWExdEFOMkk1ay1XX3lmd05XekE2aWNQWTBPNkFLakVhN1hCdC12Ui1fa20wMlhtZTJPYTdvT2hSTjZzZ0FqQng2R3A1b3paOHRKNGtmVTM0UXhkM3FrbHByX1NkWjQtcWhFREpMRg?oc=5",
-      "pubDate": "2026-12-06T11:17:06.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
     {
       "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
       "outlet": "EnergyNow.com",
@@ -16,14 +8,6 @@
       "pubDate": "2026-12-05T17:24:10.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "What to expect from December's Bank of Canada interest rate update",
-      "outlet": "Daily Hive",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85TWF1eDFQRFk4VUZUQ3JOaXpvQnBXUUJPcHdidjh6c1FCNFhhSDRfOGlidFYwOEY4NG5JVmJMMWZzUGF5cFhXNmdxQjhqeTlLcHEzY3VPcnpsRTFtT0t5QnNGZjluc3ptYUc0Ulhzc3dTNG5Ed3VvWnQxWQ?oc=5",
-      "pubDate": "2026-12-05T13:00:00.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
@@ -74,12 +58,28 @@
       "categoryLabel": "Labour & Inequality"
     },
     {
+      "title": "The best reverse mortgage rates in Canada right now",
+      "outlet": "Financial Post",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Mdk1idGZhMm5DRVFCTmp4d2tSaUUtR3pEOHpKaUZtNGotTGlMTlJGWFIyQS1kLWtieE00VG0zNGw5Um12NWlGUmdERGJSV3hsYVFRdkhBT2hOVEVRREl2aENDNDhKUzlKU3FyZmdRVkxRZ2UyblduX250SjB1UQ?oc=5",
+      "pubDate": "2026-12-04T15:08:07.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
       "title": "CRA shares 2027 federal income tax brackets",
       "outlet": "MoneySense",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhYVpBdjZPNUxMSloyLUx2c1Raa21oMlBfSVNnckk4OFpGUXdnZzFIMHpLa0NJWHZfSjdpNEZXRzJPR2h5NEJDTHJ0LUhGZlJGUmNTdkd2WnRuOFNkeE9TVm5RNWpxNEU?oc=5",
       "pubDate": "2026-12-03T21:00:47.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
+    },
+    {
+      "title": "2026 Federal Budget: Canada Growth Incentive To Promote Investment In Canadian Businesses",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWG1jLUZMVk0zRjBpek92V2pOR2s0UzBORDVvQldxTFJTY0lSV2NCUGpKTjNZQzlpc1R2OFRlR3Nhd0JXT0pacmtIb0YxeFpwTFlMMEk4OFRJVG1yV2Vjc0VXU1JQRjdPYkJGNWFzV25iQ3pvRjZXSzRwZWJRLUtQYldiVks4aEpaUzlGTlBTQVdDcjFTQmZuVzJXSGZSX2QzOGgwZFNyTjhDdmIyRUVFckRkdnpreVZzRU5jNklsXzJJTVJ0TWtDa2Fha19JOE00MWRZ?oc=5",
+      "pubDate": "2026-12-03T10:21:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "Our Response to the New West Coast Pipeline",
@@ -98,14 +98,6 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "Federal Budget 2026 Opens New Doors for Eligible Foreign Homebuyers",
-      "outlet": "McMillan LLP",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWhlQUxyWWM3dy1KemlHdHlvRjIxS3hFZzI5QkNRZm1oTW9lam82QTRMVWtrbnd5TGxSUW5XWkx4ZnJzUTBzdXljRU1RTURUeVRCT1JkNkZwRm9KaUgyVEF5UTFoclRlWHNaLXdoNk5jMndudjZoUzN0SF9EaU9hWGNuLWFzcVV5NU5oQW1FeUJqMDdFSW9fOWtvb1lFQ21sQUtaRGs1MDJoQnk1ZGdN?oc=5",
-      "pubDate": "2026-12-02T08:53:58.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
       "title": "How to file taxes in Canada: basics and checklist guide",
       "outlet": "Wealthsimple",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXWF85SnliS01LUWpudk5jM182UE56UXpSXy1mSVRKdFo1clJVMm90MEZzQjl5Q0pORm1CZGhrazhPWDNCelhwam9McV9RN3JLYm50SlA5TE9nMllIS3lTZEV0U3d3a2ZPc1gzZkNKQVdqR0ZmM0x4Mm4xVzVPUnM3RzE4ZEFyMWd3?oc=5",
@@ -120,6 +112,14 @@
       "pubDate": "2026-11-30T16:44:58.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Canadian GDP growth slows in Q3 but underlying demand remains resilient",
+      "outlet": "RBC",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlItR3dPVjk0OFNPaGdBTHdPYWpvSWNzMDFkUWhwZkd2Z3NyR2VPUWRjWUViQW5UX0ZZcURmakZsaDBHbEdfZExRNFlWVDR6VkxFYzJsZXUxZFJBTTctdlJjcDlQMWNhSmVJNzNjcTdPZEVpbVlzcnU1Z085cGFHRThTb1R3S3FnbllHYXhqbUhKQVlmUkdLRE05T0UyTE5EeFZSSWRFNFAyeVZHTDhianJDd0NGeVlBd1Fob1pOOEZYeS05LURTeGNCMXUySS13T2c?oc=5",
+      "pubDate": "2026-11-30T14:33:14.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
     }
   ]
 }
