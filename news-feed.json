@@ -1,19 +1,83 @@
 {
-  "updated": "2026-12-07T14:37:24.444Z",
+  "updated": "2026-12-08T03:55:32.379Z",
   "items": [
+    {
+      "title": "Canada's Economy Is Growing. But There's Barely More to Go Around.",
+      "outlet": "opendatacanada.ca",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaTczRTV5VWRzVzQzU1NYaUxPUU05R2c2cUt5bWdQUFJJV1VGRlJCd05qWHNrODdBS1BaSVlBc0VSNC10T2VCRUprNERXT2VaMWJqQ09IZjhaQmtwcDVOeHF5dnE1TVZkNTV0djNtM2RGdUpPdTdjd0plTmJkUTA?oc=5",
+      "pubDate": "2026-12-08T02:11:24.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "CANADA’S NEXT OIL EXPORT WAVE: A Project-by-Project Look at Nearly Three Million Barrels a Day of Potential Pipeline Capacity",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaXBLZFBMNkw4TGZ4OC1McGwtaDQ3YmlXcHJVVVZQalgzeTZ4SVJNY21JcUFuMVRiaVhoODNZZk9nQm1LVi1YTEpJWUw1UU9ZaFItbGljY2ZyNHpRYmZreUJLM0FPNkhyYTZNMzZMN1Q3WW5TcHFZYTM2Y3RyVFNjWXB2Nzlmd1JrUm9pSzlDN1BOdHVYQUdUckREQmNQTEJTRkl1bHlVblFWTThCU0IxRVJuN3dNY2xSVGtnRUNRZzhTb2NrV2ttX21YZDlsVExoOHNqbmpjUHY5MDdPZWNud3BfMzNFeW5T?oc=5",
+      "pubDate": "2026-12-08T01:27:26.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLRzlhWDlJa3NKd29EMnU2TG13TmNVWmprZHVNMk9xZkRWQ3dNY0l3aGdyVGhmZXpnUFRCQlNZcUQtNmR0S1FSdl9VMm1IcUtjSWNsazVGZmdRRjBCU1BuNVI5MFhwN2JTd1UxVkNjRHo3UQ?oc=5",
+      "pubDate": "2026-12-07T23:43:38.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
+      "outlet": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE9iNzhwX1hpbENuckhoMTVPSXExUngweTNQNjM4YlZTUjBJQmFUWTZKSzdPSmZtSTNmZUJtWWpveW53bkFsbHlOMVNMS01KamdIUnJUTHpOZ3VOMzQwQnZTVUxxRExDREVHSlFER203RWR5YlhUdFNNbFFlSGRoTFFudVNqLURKMUxTTjAwWURPMy1aNWFhZGd4ZkhtU0Z4eE13c0NqdW1qd2FNb0JkYmlPS2hmSkdE?oc=5",
+      "pubDate": "2026-12-07T23:22:27.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Abbotsford drops 1,100 jobs in November",
+      "outlet": "Abbotsford News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJcGtjNEN2bW1uQkxmT2k4aGxBZmozTUpYWHB4WjQ3eWQxYnhjdVp5ZE9pd0Vub1YxRkdmZ2xVRmItYW9JUFBPRDJCT1lwcmVJNDl3SWNLZXJTVExkblNxcHptYXEzQXQ0aU13MGVFSFgzclVrenpsbVE0bw?oc=5",
+      "pubDate": "2026-12-07T22:34:34.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week",
+      "outlet": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
+      "pubDate": "2026-12-07T22:19:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
+      "outlet": "Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenJwNHgzeDc2dWk5emg0YXVzR21jQ1JzNnlkTmVMSWlMR0xYZVpuQTY1VnBlTVFkb0Z1ZUd1T2lpdEVpQWNSM2w0d2Y0UEJmN2lGODFaLXNrNGFkSkhXZEw1TWJDdHp0RWlRYS1IV2FxeC1GWjRvRmtuMF9VSUdaNDRlcjRGOTd5UF91YjJiTjNManZGNUxIRDdSS0hCNFJoNHhZZkpURDVNQjVFSjJVSHZCSTByaDlLSEd3?oc=5",
+      "pubDate": "2026-12-07T21:26:19.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Bank of Canada Expected to Raise Interest Rate to 2.75%",
+      "outlet": "RED FM Canada",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSUhSaXdrUy1IdWRvOWd4SWZheWFYNTBDRHVxbk8zNWs4Y0JzVVFvNGthY0kwWkJ0Q2Uwd2RrYWRjY1d0RWdnU2NXOW1lMlpFeWdYc25oSWxUUWVjQWJOcHlkZTFXVGk4Y0tiMzlUeVBwRkdSNzVTZmlfdldKYW4tLVpDVU5TOXBlR3dJdW1PODdON3JWdHpqUHI3dmVwa1U?oc=5",
+      "pubDate": "2026-12-07T19:17:06.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "CRA aims to make tax filing easier for small businesses. Here’s how",
+      "outlet": "Global News",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45R0FLTGplTXV2bHJSeC1nTzFYY0ZMeUtXN19tbk5SY0k0Wjg0d19BNFVOYzJCbFZrV05LMHUtZ0tqNVpCOUhZbmxVRjBzR2lja0FkbF95WUJDM25QZW1Wb1ZLY1B5dnhHWTUtb3ZBbEU0RkkzckhkeQ?oc=5",
+      "pubDate": "2026-12-07T16:47:54.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
     {
       "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
       "outlet": "Marine News Magazine",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWJhaXdHUVFhN0dnZmhhdHF2dTZNSHZLbHpkU0tCbkdxc0g1Vk9rU3MyWnZmNTkzYXI0WkYwUzZJU0NKd2hIaTdyU2ZFc2N0b1RkUzByX3ViV3MxNkpCYkxPUmtFbWloeFpCWTY4T3JTQ0RpSS1Hc05oWEdtd1VwRVJfclY?oc=5",
       "pubDate": "2026-12-07T13:15:34.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "COMMENTARY: West Coast Pipeline Designated in National Interest—But Canada’s Burdensome Regulatory Process Remains",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2VnMTBWZ0JKTktjUmhvWWVoZVk3aEZLUlNEM0trQXZQWTFhak9LMkpkVDY5TFNyVkRpOVJjVkpHdDBjZGs5Rl8yYWtrY2NiUE1pclQ1VUxQQ2Q5QlZlcGI3SHk3cl80SUxROHJrOUhEMnFJc2VUem5OcTRyYzVJVGRSeUVURVJFcDZKWEVjSHZYS0pkR0pnYU5ReXFUMVNtQ0djZEtxWXdSZ0V1cDVKYjVyOUlmME1sakt2T3plRlpTckVKSGg1VWg2TFZzaldDLXAwQzhmN29GQQ?oc=5",
-      "pubDate": "2026-12-07T11:47:50.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
     },
@@ -26,36 +90,12 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
-      "outlet": "CoinDesk",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb0llYm8zOENNLXZjV05xZG14cnlBVkJncm5PNXFWLU1XRENET214UUgtTmo2LVNfb3R1ZGRlMDdlOThldGpxbFd3ZmxTYl95STdZZzVYc21OcDZRQkl2a2VYZkZtTmRlU2huYWhCVGJpcGpOamh0cHluRk1OUHBCVzV3azdUQjZvZ2o2Rl9CekI5c2JpQ185N0hCZmZsekVqQzJzaXFKNHRUa2RUVEhhRWM5RURZeHhDQlE?oc=5",
-      "pubDate": "2026-12-07T09:53:15.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
-      "outlet": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE9iNzhwX1hpbENuckhoMTVPSXExUngweTNQNjM4YlZTUjBJQmFUWTZKSzdPSmZtSTNmZUJtWWpveW53bkFsbHlOMVNMS01KamdIUnJUTHpOZ3VOMzQwQnZTVUxxRExDREVHSlFER203RWR5YlhUdFNNbFFlSGRoTFFudVNqLURKMUxTTjAwWURPMy1aNWFhZGd4ZkhtU0Z4eE13c0NqdW1qd2FNb0JkYmlPS2hmSkdE?oc=5",
-      "pubDate": "2026-12-05T17:24:10.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
       "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
       "outlet": "EnergyNow",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTBmMHByOUlmc2ZzQXJPT3gtV0lxUU9hN3ozV050ZUQ5U1ZiakhKYWt6bk9nLWsxajRleEdERmd0cHppSHhzeDRuWmpiSDNzLUo5TkFRalpZV0Q0MVJkZlJrb2lzYUtQVkVYTlVJd0xTcUp0U0oyZ0MzX2FGd2hqdzRObnpPUnlJQWc?oc=5",
       "pubDate": "2026-12-05T12:42:03.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Windsor’s unemployment rate tied for highest in Canada",
-      "outlet": "Windsor Star",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUk1COWtYdDZWdDd4YkltYVBRMF8wZ2RLVlFhN0o0ZjlROW1zaXVUQU9aOWF1NnhUTlJ6QlZWZGtkVU9UN1l3LXZSQi1UaXVZSHZ3Y3gtZlRuY0ZFb08zemdKbV9iak9ENndDMmpwYTB5Q3JDUktMWUs1eElTVGJxdDNZRmNyT1FpTE5rdnVRbnFHeG5oVURKbUhmcw?oc=5",
-      "pubDate": "2026-12-04T22:55:34.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
     },
     {
       "title": "Canada's unemployment rate falls to 6.4 per cent",
@@ -66,22 +106,6 @@
       "categoryLabel": "Labour & Inequality"
     },
     {
-      "title": "Ontario Welcomes $455 Million Investment to Reshore Mining Truck Manufacturing",
-      "outlet": "ontario.ca",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcU9uNURBQmtKeWZsYjUzejEtcnlHZEJnc2pSM0d2TE9nZ2U5UlJQakNWTzA4MGhZSHFnUnJVZGh0RDQ1YTNDY2R5aXR2a196ZnZkdmJvRTB1VXRCb3o5WlROM1Z5WWc1N1ctSlNDaGQ1UXJmTkNMWm1MTTZHR05Hb1pEblBPbm9yUTE0TlNhRU5oSE5WY0F4MjBTRFRack1xTHE0TnlvMnM3ZGtUeV9yNkdIaU5YWUZCdlFiQw?oc=5",
-      "pubDate": "2026-12-04T19:09:21.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Inflation worries driving BoC and Fed interest rate hikes",
-      "outlet": "RBC",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2FiVnk4dkNHM2ZaUlZQdVNPYmxNc0R3a0F3WVlNQ2NKZ0EtM1pBQXVxYnpOREFzRnZzV3JxdVpJRVFQR18wS2ZfLW1MUWJibjZrSi1XVzJ0b3RpYXBYZjQ3aFlhYzhqTng2RmJ5WUhwN3lDWUZCczJ5alFocDBGZ1BZUzl0T2x5enJaTXhzQUlMb0tvNGNfMzMxOEwxSkRjdmlLZG1yU2I1Tl9h?oc=5",
-      "pubDate": "2026-12-04T16:57:55.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
       "title": "Canada Unemployment Rate Drops to 6.4% in November",
       "outlet": "WSJ",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlNRZUF1dk52MUJFUXQzcl84UEh0QW5NX0dhem9ZR1gyYW5CaXN0S1lMN3NkdmhrRmhTU2Y0SDh4S0ZRbDRWc1pRel9FNjV1dU5HZE5GX1BnR1g0Um04SV9IOU5yZnZPT2g3YkxONnpsRk9VS2MteGZjUEtNbDlLeE80ZS1xNkJzSmQ1X3BGOW1RZC1hbWc?oc=5",
@@ -90,34 +114,10 @@
       "categoryLabel": "Labour & Inequality"
     },
     {
-      "title": "The best reverse mortgage rates in Canada right now",
-      "outlet": "Financial Post",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Mdk1idGZhMm5DRVFCTmp4d2tSaUUtR3pEOHpKaUZtNGotTGlMTlJGWFIyQS1kLWtieE00VG0zNGw5Um12NWlGUmdERGJSV3hsYVFRdkhBT2hOVEVRREl2aENDNDhKUzlKU3FyZmdRVkxRZ2UyblduX250SjB1UQ?oc=5",
-      "pubDate": "2026-12-04T15:08:07.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
       "title": "CRA shares 2027 federal income tax brackets",
       "outlet": "MoneySense",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhYVpBdjZPNUxMSloyLUx2c1Raa21oMlBfSVNnckk4OFpGUXdnZzFIMHpLa0NJWHZfSjdpNEZXRzJPR2h5NEJDTHJ0LUhGZlJGUmNTdkd2WnRuOFNkeE9TVm5RNWpxNEU?oc=5",
       "pubDate": "2026-12-03T21:00:47.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
-      "title": "How to file taxes in Canada: basics and checklist guide",
-      "outlet": "Wealthsimple",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0FXWF85SnliS01LUWpudk5jM182UE56UXpSXy1mSVRKdFo1clJVMm90MEZzQjl5Q0pORm1CZGhrazhPWDNCelhwam9McV9RN3JLYm50SlA5TE9nMllIS3lTZEV0U3d3a2ZPc1gzZkNKQVdqR0ZmM0x4Mm4xVzVPUnM3RzE4ZEFyMWd3?oc=5",
-      "pubDate": "2026-12-01T08:00:00.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
-      "title": "CRA suspends pro-Israel media ‘watchdog’ charity",
-      "outlet": "Future of Good",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhY0gtZzcyT3R1ajVjVm9FMUZGN0p5eWRKTktEZmRhZWl0dGl6eGxkS1Z6a1BxZ3N4TXFCb3lDNG9GeER0TVJvQUdab2NWX0dlbWZPWWlsVFdJNXF3TVBhRm5vdUFXUmxkRFRnOWtjTG5TckNyQ1F2eDBMUQ?oc=5",
-      "pubDate": "2026-11-30T16:44:58.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
     }
