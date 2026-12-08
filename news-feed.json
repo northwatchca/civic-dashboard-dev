@@ -1,13 +1,37 @@
 {
-  "updated": "2026-12-08T03:55:32.379Z",
+  "updated": "2026-12-08T15:05:41.558Z",
   "items": [
     {
-      "title": "Canada's Economy Is Growing. But There's Barely More to Go Around.",
-      "outlet": "opendatacanada.ca",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BaTczRTV5VWRzVzQzU1NYaUxPUU05R2c2cUt5bWdQUFJJV1VGRlJCd05qWHNrODdBS1BaSVlBc0VSNC10T2VCRUprNERXT2VaMWJqQ09IZjhaQmtwcDVOeHF5dnE1TVZkNTV0djNtM2RGdUpPdTdjd0plTmJkUTA?oc=5",
-      "pubDate": "2026-12-08T02:11:24.000Z",
+      "title": "Exports to U.S. fall 5.4% in October as Canada’s trade surplus narrows",
+      "outlet": "The Hub | More Signal. Less Noise.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVnphbmdCM0lNcDZVVFRqWmdDYk9IM09la0JTdUxUV04wTU0xTndBaVZ5MGMycWNGSmhoS3JWZDI2ckhPZHk4TmRTRFgyaHJack1VR1JtU3VQaGljQ3RCVDNYQnRhZVo3RWFvek1Qak1pNk4wTVBVbkVqU0Q5VjVXdmNoRkI2cXM2YW4wSWJ2bWlhdXplZWl5eWF1SXpaZw?oc=5",
+      "pubDate": "2026-12-08T14:09:42.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Canada’s trade surplus narrows but stays strong on energy prices, gold exports",
+      "outlet": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkZiNVlKeG5FZDIwQmVzWVlGLXVEVk1RRmZQTzhGUFg2WC1Mb1VER0R5MzF0QVFNSXhKUEZlYjktRUhObldrd0lwNFExdkVIRE1Mc0RlQXA1ZW1xSEJMY2w5RDIxQUVtMVVyNUNzakNIY2FRRy1JTGdlaHpZU1FJTzRTd1BkNk9admRfVE1RN3lCalFCRDRBSURqOU91UFR4N25oM2NR?oc=5",
+      "pubDate": "2026-12-08T13:41:37.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "South Bow Targets 2027 Decision on Canada-US Oil Pipeline Revival",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUEk0QjNOU3dqSFdxQ2NCNEV1NHdJeUFMcENhQWRzTmQ1enFnNkNILVVueDBpOGhsa1lzMWtsMmwxNFVYUzIwa2wtVlpDNXZVZVJ0dGQwVzBpbDFYVVR0aDhBYkNteVNXbm8tUGptTC1NWmd0LVZicE1sSmNvR1B3OElVZnRiN01EVU1PSFVkOFJBakVHNWVZSFF1Zw?oc=5",
+      "pubDate": "2026-12-08T12:54:04.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "As possible Bank of Canada hikes loom, mortgage brokers warn against chasing the lowest rate",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd21ZYUw4emliRDh2cHA4Nmd2QmRmUTdGUVdZV2g1S2g5TENVR2xMMEV0VnJMVmV1MmNuRVZHWGExX3loMlFaWXJiXzBWeEpPQVlTU2RMOUdBUGVwckZpTlRuUjhobXEzUFhsY0t5YjRwSlRlTFFieVJqbEtPRGNMSGczWUNsNTA?oc=5",
+      "pubDate": "2026-12-08T09:00:00.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "CANADA’S NEXT OIL EXPORT WAVE: A Project-by-Project Look at Nearly Three Million Barrels a Day of Potential Pipeline Capacity",
@@ -34,26 +58,10 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "Abbotsford drops 1,100 jobs in November",
-      "outlet": "Abbotsford News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJcGtjNEN2bW1uQkxmT2k4aGxBZmozTUpYWHB4WjQ3eWQxYnhjdVp5ZE9pd0Vub1YxRkdmZ2xVRmItYW9JUFBPRDJCT1lwcmVJNDl3SWNLZXJTVExkblNxcHptYXEzQXQ0aU13MGVFSFgzclVrenpsbVE0bw?oc=5",
-      "pubDate": "2026-12-07T22:34:34.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
       "title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week",
       "outlet": "Morningstar",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
       "pubDate": "2026-12-07T22:19:08.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Canadian dollar edges lower ahead of Bank of Canada interest rate decision this week",
-      "outlet": "Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenJwNHgzeDc2dWk5emg0YXVzR21jQ1JzNnlkTmVMSWlMR0xYZVpuQTY1VnBlTVFkb0Z1ZUd1T2lpdEVpQWNSM2w0d2Y0UEJmN2lGODFaLXNrNGFkSkhXZEw1TWJDdHp0RWlRYS1IV2FxeC1GWjRvRmtuMF9VSUdaNDRlcjRGOTd5UF91YjJiTjNManZGNUxIRDdSS0hCNFJoNHhZZkpURDVNQjVFSjJVSHZCSTByaDlLSEd3?oc=5",
-      "pubDate": "2026-12-07T21:26:19.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
     },
@@ -66,42 +74,34 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "CRA aims to make tax filing easier for small businesses. Here’s how",
-      "outlet": "Global News",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45R0FLTGplTXV2bHJSeC1nTzFYY0ZMeUtXN19tbk5SY0k0Wjg0d19BNFVOYzJCbFZrV05LMHUtZ0tqNVpCOUhZbmxVRjBzR2lja0FkbF95WUJDM25QZW1Wb1ZLY1B5dnhHWTUtb3ZBbEU0RkkzckhkeQ?oc=5",
-      "pubDate": "2026-12-07T16:47:54.000Z",
+      "title": "Consul General Fu Fengshan Visits LNG Canada Project",
+      "outlet": "驻温哥华总领馆",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQW13dkpBTFN5SDctQ2ZUeEc1Vy03NHBCV2FqTWR4dXU0UGRIbDNtVk4wR3FxOGRMSE9hTVh2RGF1TW93SE1Jb3dESDB2Vk4zTFpMeFZjb3Zmd3RIUFF5RkdGUDRTRVdWd2E2NGExNE5QVGsxYm5XVlREUTRxQUVJTTY5a3R3UQ?oc=5",
+      "pubDate": "2026-12-07T17:02:00.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Unlocking Potential: A One Agency Perspective for 2028-29",
+      "outlet": "Canada.ca",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDNkSWNhbk0yMmtJY0pPYzZmSEtYenNHajJZdlhuMWJKMU9VaVAyeHBGbVlMRFJJbUxxaHVyaDYtdnZKam1lbnVMUVQybVNheG1HLURsOTFhQjVOM3RRM2FiMy1aUDRxS1AzdUxEcXdzYi1wNDZVLXBIY0lQb1JYdGVBUFZ2bTNKYWoxeS1oLVpyZkNQQVJFS0RmcGloak05SjAtSjRDMXpEMnc?oc=5",
+      "pubDate": "2026-12-07T15:41:57.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "Allseas Taps DEME for Canadian LNG Pipeline Marine Works",
-      "outlet": "Marine News Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZWJhaXdHUVFhN0dnZmhhdHF2dTZNSHZLbHpkU0tCbkdxc0g1Vk9rU3MyWnZmNTkzYXI0WkYwUzZJU0NKd2hIaTdyU2ZFc2N0b1RkUzByX3ViV3MxNkpCYkxPUmtFbWloeFpCWTY4T3JTQ0RpSS1Hc05oWEdtd1VwRVJfclY?oc=5",
-      "pubDate": "2026-12-07T13:15:34.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "DEME joins Allseas at Canada's remote natural gas pipeline",
-      "outlet": "Offshore Energy",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcmlIU1doNmlLdFZQUUdrc0lremoyekNnRlBJbXVqODV6RXNxWHZ5ZzRuQmN4LWFmVzFFQjJISi1rZFhScmhzZ0JtT2VWUVJTNl9uQS05YWoxc1F5aDRHQkthN0RrVXJPN0FlVkJmY3NnQTZyLWVhYzBfdkpnWEJMZXlXc3FoU05EcXo2NnJLM0hMOTZnUllOTG9wajZYZ2Q0RlE?oc=5",
-      "pubDate": "2026-12-07T10:02:50.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTBmMHByOUlmc2ZzQXJPT3gtV0lxUU9hN3ozV050ZUQ5U1ZiakhKYWt6bk9nLWsxajRleEdERmd0cHppSHhzeDRuWmpiSDNzLUo5TkFRalpZV0Q0MVJkZlJrb2lzYUtQVkVYTlVJd0xTcUp0U0oyZ0MzX2FGd2hqdzRObnpPUnlJQWc?oc=5",
-      "pubDate": "2026-12-05T12:42:03.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "Canada's unemployment rate falls to 6.4 per cent",
       "outlet": "Canadian HR Reporter",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckZkNWd4N2tqd0hjWHJzc2oxRzd0OHB3Y0lfWWloLUdDZWtxMTR4aWlVYXBYR1JsbzdQMnhvS0tMaW45bC1FcFVYLXlmblBFc25GM3JUUVdyOHNBREp3SkcwX0FpX2tHejJiS011Ri1Od0I0TXJhM3dUbk0tN0VoTUxYeTIwWkd3eThscm1SOHdYNXBIS0VWN25vYlNscHdaZ2F6NXVDTXdfR3RnNDI4R242OXZ1dHEt?oc=5",
       "pubDate": "2026-12-04T19:21:34.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
+    },
+    {
+      "title": "Map 1 Unemployment rate by province and territory, November 2026",
+      "outlet": "Statistique Canada",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VVGhJZHctUkJHUmQzRFFqS2YwbnBONGRKQ3Yzam1fYWt2S2VjRVlrSVg3UXRDU1gyNzE0dGpyQmRJMVZxTl9zQURua2hNVDByVXE3SE1rbTF4QV8td0d1aWpMUEd1MDhGakdBbGZLQWxUcEc1LW1vZDFB?oc=5",
+      "pubDate": "2026-12-04T16:45:12.000Z",
       "category": "labour-inequality",
       "categoryLabel": "Labour & Inequality"
     },
