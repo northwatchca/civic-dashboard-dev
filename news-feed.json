@@ -1,37 +1,93 @@
 {
-  "updated": "2026-12-09T14:02:11.228Z",
+  "updated": "2026-12-10T05:24:09.621Z",
   "items": [
     {
-      "title": "Bank of Canada interest rate announcement",
-      "outlet": "Bank of Canada",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2dRTFZPMnVxN2QzZEYtTXQxa2ZVUVI5aUZiaHBVOFE4SFptZE9wM18wUkI5WERBMExvVDlyRmp5ZmJHWXNaVXgtYWdBYjRtTjJaVUd5WnhfNTByNlpTd0JBSk82WTF0THpXbW9zdGlxbmxfR1NHREdiZWhiT2dPbER6WUVZaGdCUzd5blpnUjAzZw?oc=5",
-      "pubDate": "2026-12-09T13:28:25.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Bank of Canada set to make final interest rate decision of the year",
-      "outlet": "Global News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVy14ZVlLSDNkbVlFckFIcW5YNGVJcUxJRmE3QnNZQnlCQXBxbG5DM0pVTGNTU2xUYWhXY3gwejVKMzEzNVVETEcxQkhJQk1uX1pMWTV6eFhOenNtMmpuRmh6UlpUTmlJYnFQdzVvODljRDBqckhYM09yNTRJQl9mUG5GTktqQQ?oc=5",
-      "pubDate": "2026-12-09T12:27:06.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Canada’s exports are on the rise, but fewer businesses using foreign ministry’s trade-linking wing",
-      "outlet": "The Hill Times",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkJsN3RMZV9DZUFhNWhpUnpKT0pyd29kV1FhZTJURGk0RzYxakJkRTFmdDJLMFJvLVlPY2hBNHI4NmYxajVLRXRRODJTMndHMlRJTnBXY1dDY21jd0kwSkdNR2RBVWF2ZldhNnRxWWljRk5SVDdtWkFhSVBzWC1MZGd6QWtpbk5pWnpGeVFHMDFpOXJrLW8zUFZyY09GWHYtejhiYmJiZkRHakdhYTBjSmUxZmZ6MV9QWFgwWWtIQXdjMk9VeFlKSE5LYWt5dkE0QzZ1VXFRTQ?oc=5",
-      "pubDate": "2026-12-09T06:27:46.000Z",
+      "title": "Canada’s goods trade surplus shrinks to $4.5 billion in October",
+      "outlet": "The Hub | More Signal. Less Noise.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdE4zNEJ4YjBTUy15MmxEbk1rQk9YZnpld29DY3RvbXkwSVFKcF9WSlRhaHpaaVZGb3d6TTFEZ0dXX2tmSlhqbkRmMkdYX2U2M202blFLMkJYU3haMnJRNmluYVdNdXBJNnRYMDgtRi1lYTZZSXkyUDlzckFydW9rRHlPaG8yU3BWcERHOWJpNnZZVmFBRFE?oc=5",
+      "pubDate": "2026-12-10T04:57:48.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "LNG Canada Nears Crucial Phase 2 Decision as First Expansion Year Builds Momentum",
+      "title": "Okanagan real estate market cools as Bank of Canada raises key interest rate",
+      "outlet": "Global News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYU9abE1vM0NacWNlc2FmZDNlcm55NzQzMlUtWDV5cUducWlIb1JBYWcxMFJPeUh1S3BxM3A1TzdjOGFKUVJ0MHVwd1g4dmtUeFM1T19rU3hwek1TSldYVi1hOHRUb0FBYlFjV3R0NXBWdE9IQkJpVnBLRDlhZk94ekRpWHJFVjBFNWdMZFZuVDBsT1ItNndZcnc4Vnl1dkRybThidGxvblNCVENxMy1r?oc=5",
+      "pubDate": "2026-12-10T01:30:30.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Budget 2026",
+      "outlet": "CPAC",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JeG95MlNWMHR1el9QdlMxVlJqbjJVRGtvT09fdklaR1gyRHFhTUlZa3ZPQVY2WjJ2bTd4MkM0MkZhNWNwM2g0TW5WMWRSVmxrakEwYWdR?oc=5",
+      "pubDate": "2026-12-09T23:40:41.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "WEIGHING OPTIONS: PetroChina Reportedly Mulling LNG Canada Stake Sale to Fund Growth",
       "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXy1MRlJ2MUdNa1FZVFhJaVV6dmdoTDg4eG1xeWMwM1o2cWN0WG9BaUVNYnJzV2hHUDZLV1dSMGxNUzFZa1RyVEZSd0QtSTRpQVRNZENNdXE1SF9pTWxTU2g5VmIwUXJUX3F0OVAtcGpkeG85c2d6bllKODdVY2Z5dXR6anJteWt4aUREVFdtTHRTcnR4eGdaeDBfVmpvS2JkRFpPejZtMGI4bkNGbUNYTw?oc=5",
-      "pubDate": "2026-12-09T00:14:19.000Z",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORlNtbTVpa3JVNnM1cFRPa1FldGZ6MW1Ba0RWaTlhNm5xZml4MEVORm1xejhZd0tYR2VxLWNXUFdFR055ZUhYakVWc1VzWTlvazI1YllaR18xc3B6eS1ocXpjTkVPMV9nU1NXb1dpVmpWTHR6VmJUVmZqdG1CSUc0MklpZnFaOWo3S3ppSmtjVGlhZTJIdjdJRHdPUXQ?oc=5",
+      "pubDate": "2026-12-09T22:45:21.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
+    },
+    {
+      "title": "Budget 2026 CRA Notice Of Objection Deadline: One Year To Object But No Second Chance",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZko2MWlsQ3VEclNBOFhKczNHMF9OZlNkUXFrVVFXMVlJcXdQcHh5bFBBQ1JIUGRpVE83S3hCOHNyeS1EZHVjbXBOX0MzX1BrdEdqcUxVZm1pMDJlYjY1OFc1ako0VGt6R2tRT2Z1Nk5xSnZsM2tiQTlrN0VTa3hFS0RxSFV1a21mQl9ULUgybUxsTE90N0RQOExpQ3JkWEV2Wjd6dzdjd1EyTFd3NjJESDJGU1gwLTN4X0Jyem1ZUElOYl9WY0xLcTBRZUxJZw?oc=5",
+      "pubDate": "2026-12-09T22:04:19.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Ottawa limits free national park admission to Canadians, permanent residents",
+      "outlet": "Rocky Mountain Outlook",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRExlcW1GSGhTY2EzNXQ4NkJQMFpJMVZhb3NxSDl5M2c5Y3FRa08tenJLLUR6ZzBiOEJCRkNWS0VPSUg2d1UwWHZUbHRHZDlBbkZtV1R2OFN4ZUFHXzVhRElHeHJNRjJNemVhYk1EVm1kVUg2dXJhakhKemV4dDB4djNxVzljcEFMSVo4OGlZRkV6QUJqZFFCalpEYzlQUmNWLXdTV2hPOHVraDZoSU50SU1IOWk2SEk?oc=5",
+      "pubDate": "2026-12-09T22:00:00.000Z",
+      "category": "demographics",
+      "categoryLabel": "Demographics"
+    },
+    {
+      "title": "Canada can’t afford to lose its best and brightest",
+      "outlet": "Troy Media",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVGRIdEdtcHd3UDBoZTZfVXFRa0hTMWZhdTRLR3ZiQTRkUVkwTzdQNGttNmNkYThaVU9aT2FVNVQ5bjBsSmc4UjJINnY1YkpzMjFqMEFIaEdpOTlDU3NEQVpad3hET1A3MlI1MXoydlc3Yi1rUFpvOFlrOGxJdG1kaDFrUmtHUzNm?oc=5",
+      "pubDate": "2026-12-09T21:21:56.000Z",
+      "category": "demographics",
+      "categoryLabel": "Demographics"
+    },
+    {
+      "title": "Team Canada Trade Mission to Mexico: boosting creative exports and collaboration",
+      "outlet": "Canada.ca",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSW9KSFVqY1IyYUVrWC13Y28tLXY4aGFWNFlXc1FIMlBTSl9nVXhMUjdKRTBqZEN3V0dpV1hPVjBSOUhwV093LXlCeVNJdkI3Q1FxWmhmQWhEUjA3cllRVnpXUkxORTdWWDJZWXZySmt4SEY0S0hLVkMwSUIxeXVfQ3VFeGJteHdDcTUxOHh0eXFQQVd0bWdrbjZacUlRUVFFSlhTYmhNUGZGRm0wOUtmYndFTHpnblh3?oc=5",
+      "pubDate": "2026-12-09T19:18:55.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "COMMENTARY: West Coast Pipeline Designated in National Interest—But Canada’s Burdensome Regulatory Process Remains",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2VnMTBWZ0JKTktjUmhvWWVoZVk3aEZLUlNEM0trQXZQWTFhak9LMkpkVDY5TFNyVkRpOVJjVkpHdDBjZGs5Rl8yYWtrY2NiUE1pclQ1VUxQQ2Q5QlZlcGI3SHk3cl80SUxROHJrOUhEMnFJc2VUem5OcTRyYzVJVGRSeUVURVJFcDZKWEVjSHZYS0pkR0pnYU5ReXFUMVNtQ0djZEtxWXdSZ0V1cDVKYjVyOUlmME1sakt2T3plRlpTckVKSGg1VWg2TFZzaldDLXAwQzhmN29GQQ?oc=5",
+      "pubDate": "2026-12-09T16:11:58.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Text of the Bank of Canada's latest policy interest rate decision",
+      "outlet": "BNN Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaXdvMGJ2TTdtR0h4dmlxMmlITm84ZVpMdFI4X25ydHZhU0JoZERBYVhLZ0U0a2kwNEdKLXVvRkpUNE9uYmRLaFlyNWZmOXhzaXBMQ0RGSjBiRFBScTBlcmw0MWRCeDAwSXNWNVgwc0E0MlRtMnVfLUZrdUVPRWh2VGVZbXAwRjBRMDkyV3RFb1JjY0NMMHZXdW9Ec0ZINElVbWxDcmUyc1lvTGJpMno2dExlR3RKN0dELWhoZWxmM2g?oc=5",
+      "pubDate": "2026-12-09T15:16:33.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Discretionary Decision-Making at the CRA: A Q&A with Kathryn Chan",
+      "outlet": "Carleton University",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjRDUHQ2eE04TnlKNE5ySDVxM3lkcC1od2NudmhPODA1b1FuQ3NnYVg2TWdCcUk0Q2ZTTWRKMTA3aFRhREx3eGstLWs1Q1JiRVJKZWdzUDBmdEV3N281TVgybXloOHd0eUFGRlBjblpWdmZKeENveWNWekZQZlc5VlVVTzB4UFBvcjM2MW9WTkFRNWlVSW1rcTd6NA?oc=5",
+      "pubDate": "2026-12-09T08:04:59.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     },
     {
       "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
@@ -42,14 +98,6 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "EDGE OF SOMETHING REALLY BIG: Canadian Pipeline Industry Seen on ‘Edge of Something Really Big’ as More Projects Advance - VARCOE",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTliWXRBVFQ2M3RXRzBxQzZfOENwUnBsS25PU3RpbFBMRERPNHl6elVrNlRDa2l1TjlmS0dhMEw2dHo4cnYzVWZGbFp3R3FTd3ljclE2dW9vUldSams2cjZhdDlRMnQ3RU1NUkZyNTdVbDZ1T1JYcE5pZHY2R29tVDNCTGtFYVdwTkQwS240VVF1eGlRTFQtLXJoUmpObHBtZWRFWGktRXpPdWtDSk50dG81bFllRko2dkE?oc=5",
-      "pubDate": "2026-12-09T00:08:13.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
       "title": "B.C. pipeline resistance complicates Canada’s Pacific Link ambitions",
       "outlet": "The Narwhal",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81X1NIMlQ0MWVOajRWRG5IbzduLWpOeW9DMzRUdXBPeVJpSHU0REYyenl0UWRVbm1idFUzYXotV21iWDk2dVJQTzlxcE5qZVEzY0F5MkpDc3IySFF5SzBLUGQzWmJxWnRxM1E?oc=5",
@@ -58,20 +106,12 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "Canada’s trade surplus narrows on lower aircraft and gold exports",
-      "outlet": "RBC",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNHI1b0VjTE9mSHJJS0U5ZVFUUFp5QnVZMWk5dUVFcnNSNDZCeUZTOUpzb25qZUNMd0VSNmRubktNU1hMaEVnLXJDdml3bHJUMHZSblY5LW01R2FFenJVOHVNbHVIMWFqcE5sbkxMdkhpNU1mc2FMemxkaDhVRl91eFF4c19CUjJVZGR6UmJFWGsxVVdDZ1drZ0c5d1llSjd6cThMTmVyVmpwb3RTMDJqMlNyWHp4V3VERjhNU1pBQ3Z0bFh3cnc1VQ?oc=5",
-      "pubDate": "2026-12-08T15:23:09.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "A Bank of Canada Interest Rate Hike Is Seen as a Done Deal This Week",
-      "outlet": "Morningstar",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGRxSnZJTkp0S0M4RjV4N2dZSVo0N3RPTnRleDg1NkJYMHlMMXU0R0JucDVCWklfSHhhVXIyQkhwbjhJRDFQRjA5dTZnSkdGbjZJUlNUMS1PWWRoTElCS3E4TkdycDdTcG1lbmVpT3N1ZE8zYVZZTWRJREJ2SHBGT0IxY0lCaWlfM2ZZdUtaZDUxU2w1X2VIV2xGemU2ajM4Z1B3OXh3?oc=5",
-      "pubDate": "2026-12-07T22:19:08.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
+      "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLRzlhWDlJa3NKd29EMnU2TG13TmNVWmprZHVNMk9xZkRWQ3dNY0l3aGdyVGhmZXpnUFRCQlNZcUQtNmR0S1FSdl9VMm1IcUtjSWNsazVGZmdRRjBCU1BuNVI5MFhwN2JTd1UxVkNjRHo3UQ?oc=5",
+      "pubDate": "2026-12-07T23:49:08.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     },
     {
       "title": "Canada's unemployment rate falls to 6.4 per cent",
@@ -80,46 +120,6 @@
       "pubDate": "2026-12-04T19:21:34.000Z",
       "category": "labour-inequality",
       "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Map 1 Unemployment rate by province and territory, November 2026",
-      "outlet": "Statistique Canada",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VVGhJZHctUkJHUmQzRFFqS2YwbnBONGRKQ3Yzam1fYWt2S2VjRVlrSVg3UXRDU1gyNzE0dGpyQmRJMVZxTl9zQURua2hNVDByVXE3SE1rbTF4QV8td0d1aWpMUEd1MDhGakdBbGZLQWxUcEc1LW1vZDFB?oc=5",
-      "pubDate": "2026-12-04T16:45:12.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Canada Unemployment Rate Drops to 6.4% in November",
-      "outlet": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSlNRZUF1dk52MUJFUXQzcl84UEh0QW5NX0dhem9ZR1gyYW5CaXN0S1lMN3NkdmhrRmhTU2Y0SDh4S0ZRbDRWc1pRel9FNjV1dU5HZE5GX1BnR1g0Um04SV9IOU5yZnZPT2g3YkxONnpsRk9VS2MteGZjUEtNbDlLeE80ZS1xNkJzSmQ1X3BGOW1RZC1hbWc?oc=5",
-      "pubDate": "2026-12-04T16:44:00.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Free admission for new Canadian permanent residents and new Canadian citizens",
-      "outlet": "Parks Canada",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZWpuRzExU2dQWjZ4NUJJOS1zb1hNVWZtdUlOZURvZGU4WHlpQUxkQ3Z0STU5RUdJZHJNaVRoLTlTX0xlUjhDRWNaRWVwVmlVd3Q2UExXcDVfSzI4V3N0ZHV5cjc?oc=5",
-      "pubDate": "2026-11-25T08:00:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
-      "title": "Changes in the regional distribution of new immigrants within Canadian provinces, 2001/2002 to 2024/2025",
-      "outlet": "Statistique Canada",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXY1lETV9GZjJuOXJUWlE0aTBvNG5wWl9SZGwwQnJjUlFLT1hOR2JwWlp3QV80OEh2TnJnbUZIMm40WGtnODk3U1pGd1hVREtkRDY3LTgtX0NaZHhQN0UySUlRUmRVdUFaQl9IcWNzcTdwRlFlNDRR?oc=5",
-      "pubDate": "2026-11-24T08:00:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
-      "title": "Explainer: Understanding what’s in Canada’s Immigration Levels Plan",
-      "outlet": "CityNews Toronto",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNd3BESDNUSkJQYkV6R0JiTEl0WEpjSUlubm05Rk9zUnpBYXFfdjFVT0J1LWRBc055OVRpUEREZjdTTzVXZXltZWEyMEVrMDJlSnNCQzhwY1NMMFJFQVUtc1AxV3Jvc1VmY0Jycml3b282TGNmVENOdHdiSUhHdVhVZWlXcUpocjBwSkRzWHVUbDcwdFowSGhPTGo5ZGtjd1JxSU8xUHlyZw?oc=5",
-      "pubDate": "2026-11-16T08:00:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
     }
   ]
 }
