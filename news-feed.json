@@ -1,13 +1,69 @@
 {
-  "updated": "2026-12-11T11:18:23.260Z",
+  "updated": "2026-12-12T04:55:53.953Z",
   "items": [
     {
-      "title": "The 2026 Federal Budget: Great Expectations",
-      "outlet": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnRwSFU0Y1ppZFRRczJGd0hWdFZsNktDVnhpeHk5WHJqTXVZUTBLbnlkaFV3UHdVV1NuMXVBYk1NUVl2OFZYdW5OWTMzQlZyRl80R3otNDRSUzFKYzZ3NDBVNUpOZXRDY0g2aU56eW1EM19wTWlwczRIOThsdlN4YmVhMWpsdER4VGoxT2lDcXU1R1RtOFE?oc=5",
-      "pubDate": "2026-12-11T10:17:52.000Z",
+      "title": "The mounting B.C. resistance to Canada’s Pacific Link pipeline push",
+      "outlet": "The Narwhal",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81X1NIMlQ0MWVOajRWRG5IbzduLWpOeW9DMzRUdXBPeVJpSHU0REYyenl0UWRVbm1idFUzYXotV21iWDk2dVJQTzlxcE5qZVEzY0F5MkpDc3IySFF5SzBLUGQzWmJxWnRxM1E?oc=5",
+      "pubDate": "2026-12-12T02:29:12.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "REALITY: Tariffs, Trade, Integration and Productivity—the Canadian Conundrum",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaWJqQlU3MkY4RmY1dG9kNGktYmJNRmVvR1UtUGVSMTZwMm54c19UaEh6QUZkS2VBbElUcEdOUDY4Nmp1TGw5NHdCTDVqaXlkRVd2MzhVXzBtZXpERzM2Ump6cUQtYTJwMFVTZ1pHejNkTTYybFlzYnJneUdYbU5EYkdYVGNucXJENmloT1VTVkJoYzM5bkZ5TGNYVU84RkRjTFlVQWFn?oc=5",
+      "pubDate": "2026-12-11T22:29:12.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Investment industry contributed 3% to Canada’s GDP in 2025: report",
+      "outlet": "Investment Executive",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV3VpLWwwbTNiT1g4NHZ4QkRGckVaNVZMalVHY3hha1BGVjc0cjhXYkVmNEdnNk9McnN0enRfdmszWmYtWFFiaXJ5eGlTZVZkT203T0JWNGhzbWVGMm12QkVTVmJrTDNXS1FxOElFeFRGOE1UbDJZY3RvZDl4RWR0SkU2eUdPckJmbVF1ZWxMR2VQeWFReEtiZkxWMExhUUVNU0Z2dVNpczE?oc=5",
+      "pubDate": "2026-12-11T21:10:44.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Fixed mortgage rates could ease in 2027: Desjardins",
+      "outlet": "Canadian Mortgage Trends",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2FfM3Fzc0RxTWNBTDJOQ2pFNEZ2LXZpSkxoQWpaQzFVYTNrM0dTYmNfNW1LV1NrTDluRkl1eXFYZElWZ19hcXItdWt3MGFsbzZic3JUcEFpNzRmdjZiZmxPZ2xvdDB3OGRNa0Q2amNxUXlNUklxNlRQMXJROGpNLS1aM29ucW9EdFBtRUVEdWpOeEQ4X3dzbENQQzZkOWs?oc=5",
+      "pubDate": "2026-12-11T21:07:58.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "China’s Rongsheng Weighs Alberta-to-B.C. Pipeline Oil Supply Pact",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjIxU2g3RldDdU84S0ZjUER4dUNqaEF3V21iRnVXUFZ5WHNJa0hYcFYyek0tNlBrbDUtZklTTllPQWZLMDBuLW80NVRwS2tIUl83STJjcjVsendmcUI1SzFHSUw4NUJMeVBGZ0NxSjV4WEp5STIxdXFhdTZUQTNCSzVqMFkwQ1ZlUGdWTzRIRHRHR0VDMXdVVw?oc=5",
+      "pubDate": "2026-12-11T20:44:38.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Canada’s Housing Market Recovery May Be Uneven as Population Growth Slows",
+      "outlet": "kalkine.ca",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFJWRzlqWThhMGUyWnMyV3l3d0x4UDU3MEx5dnduaXBiRmppNk1jZ3dGZ2NlZGVrelhvenZnZW5MdFVBem15ZFI2elVFTWFjYVlhRkx3VGRxSUJnY3hzWkJlZ3UtQzJueXZ4RjVkd3R0TWpfS1RsUzk1WGNrS19qRjBJRVB3WkFxT2UzWU5LcHptLUhGVVpaQk5vSHlyLXV5LTNEckxuZ29LTFQyNEd3?oc=5",
+      "pubDate": "2026-12-11T15:58:00.000Z",
+      "category": "demographics",
+      "categoryLabel": "Demographics"
+    },
+    {
+      "title": "LNG Canada Nears Crucial Phase 2 Decision as First Expansion Year Builds Momentum",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXy1MRlJ2MUdNa1FZVFhJaVV6dmdoTDg4eG1xeWMwM1o2cWN0WG9BaUVNYnJzV2hHUDZLV1dSMGxNUzFZa1RyVEZSd0QtSTRpQVRNZENNdXE1SF9pTWxTU2g5VmIwUXJUX3F0OVAtcGpkeG85c2d6bllKODdVY2Z5dXR6anJteWt4aUREVFdtTHRTcnR4eGdaeDBfVmpvS2JkRFpPejZtMGI4bkNGbUNYTw?oc=5",
+      "pubDate": "2026-12-11T12:23:43.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Workers at Canada Revenue Agency to hold strike vote in new year",
+      "outlet": "CTV News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkxTb196UzcyLTNpelFXYWFiemc4c2I1QV95ZTNNWW84ZXFuY2ZZSVR5aDFZcElLUHpXVjFUOGY5SjJXS2hwVmtqdWJKZjZCZDhLUTRPV0tqZjZHR1FBMTVBTWNoOGczX250bnM2d2FMdm9qZXFxUE9HZHU1dUVadkJ3VE1oTzlHTGZtVUVZYzhnTHZfUmtfcFhzb1lmRG01R2tZTzRR?oc=5",
+      "pubDate": "2026-12-11T11:19:54.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     },
     {
       "title": "Newfoundland and Labrador Leads Canada in Boosting Exports to Countries Other Than U.S.",
@@ -18,52 +74,12 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "Canada’s Clean Technology Exports Are Growing But Need to Accelerate",
-      "outlet": "The Energy Mix",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk9EYmFZMFNBLTZPR0p3OVRHYUVEdTg4X09BbnRFMWtlM2xzYnB3Rm8zcUJqNk83YWhxNEpaRl9GU09aNHMtbWw0S19yTnBxQlBxZ19KU09kMGRoVU1ocmMwMGg5N3BDNHNIRGFSX1dEN0p2cEZ6Z2Q4VnFKUV9TVWdEalJIZjFZOHVQeElkaWdEcFZmQ3hJZnFLM0pwdw?oc=5",
-      "pubDate": "2026-12-11T03:25:56.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Bank of Canada rate hike narrows gap between variable and fixed mortgage rates",
-      "outlet": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzd4S0E2cFE5cVVEM3AtcVJxWTZUbkpDbGJpZDBSMDRfUkY2ZjFlc2FvUk5TYXM3WkY2cVNIbHJQcndmTmphNTJOZ0JfX0ZvT21ETlNNZ1dNZ2tydE8zaTl5OXhOaEhaRW9Od3A3MmJvSm1aRE83dF9nR3Fob2gxY1RvQmlSSHVjblMwYWQ5a0RoX195RE5GRlVZWWFjRElBMXE2clFDSVdCZlgxYmNhM0JXOTR4NnNjYlN2NE5mUWRmVWJWVDVSMVlmVEFZdzg?oc=5",
-      "pubDate": "2026-12-10T22:34:14.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "PIPELINE ASSURANCE NEEDED: Canada’s South Bow Delays Keystone XL Restart Until US Presidential Permit is Assured",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSEx4b1NXUUJRSWNfNm9uRE1nWUQ4NGhJaTNMR3hNMzdqeFp6X2w2UHBiSjhWdDhEbzlIMTBtVGUwWGh3UTkwaXdaYjVidUE3aTJNX3RicHFfQl9aSVNYckhaVlRGbmtqNHltcTlzODlPS21RSC1JdHVmYzUzZEtndnJoOFh1ckJzMlNqaVdOXy1VNEhmZ1NyTjBLNF93Qmp6bE9QSHk2X1FuOUFObkwzRkl5Uk5SbFEyUWtkNHotNWJfaDI5QmRSNF9XZWE2OUtqdm1Ya0FUMA?oc=5",
-      "pubDate": "2026-12-10T22:08:20.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "LNG Canada Nears Crucial Phase 2 Decision as First Expansion Year Builds Momentum",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXy1MRlJ2MUdNa1FZVFhJaVV6dmdoTDg4eG1xeWMwM1o2cWN0WG9BaUVNYnJzV2hHUDZLV1dSMGxNUzFZa1RyVEZSd0QtSTRpQVRNZENNdXE1SF9pTWxTU2g5VmIwUXJUX3F0OVAtcGpkeG85c2d6bllKODdVY2Z5dXR6anJteWt4aUREVFdtTHRTcnR4eGdaeDBfVmpvS2JkRFpPejZtMGI4bkNGbUNYTw?oc=5",
-      "pubDate": "2026-12-10T21:42:05.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
       "title": "PSAC-UTE announces strike votes for 32,000 public service workers at CRA",
       "outlet": "Public Service Alliance of Canada",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hN3kwMTg3MExLV2Z0bk45T1B4R3ZoUlpyaVZnNDRHaXJ1Tzd1Q0FSVk1PcnNrXzdPTDFPWVYzQm1kQ0NPQ1BZdHhjRTdqX3Z2YW5yNWRIR2lTdnBfRm1JQTVuZWlKWnR0LWxTWHZaN3V4WE0?oc=5",
       "pubDate": "2026-12-10T20:03:57.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "B.C. LNG sector could eclipse Canadian auto manufacturing |",
-      "outlet": "Resource Works",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjNPMmM3V1E1dFhDc1ZnWUJ6T0I5VGp3QUhFanpXdG90MHpaV1BxeHJPNVotNzZBeTdfVXkwUVlReTg1NHJiT012OWFwY0xSZVFlejg2QzRGdkI2Y2NuVjFlTjh2MnVKbGhJeHhTZDBid1hpYjhvWjNqRmktSkViM3A5Mm1qZjdFUzhz?oc=5",
-      "pubDate": "2026-12-10T17:29:05.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "Minister Hajdu Makes Announcement on Employment Insurance Benefits",
@@ -90,12 +106,12 @@
       "categoryLabel": "Demographics"
     },
     {
-      "title": "B.C. pipeline resistance complicates Canada’s Pacific Link ambitions",
-      "outlet": "The Narwhal",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81X1NIMlQ0MWVOajRWRG5IbzduLWpOeW9DMzRUdXBPeVJpSHU0REYyenl0UWRVbm1idFUzYXotV21iWDk2dVJQTzlxcE5qZVEzY0F5MkpDc3IySFF5SzBLUGQzWmJxWnRxM1E?oc=5",
-      "pubDate": "2026-12-08T15:42:31.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
+      "title": "Bank of Canada Raises Interest Rate to 2.75 Per Cent",
+      "outlet": "CPAC",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRWlHdW8ya3JOMEJqZmExcTZLVVVreTE5bE1ZTXlVZ0ZsS285TXFxR21mU2VvMkg5OHU4bXR6VlBpZGlRNk5wam4tSzEyQ2xZRHZpX29FZFNEQnJiTUk5N1A2MlhrdURNdEdKNC05RmpKRjZwZ3cxU3JNaU5aTTJBTE4tZm1pYmh2aFEzTl9HREhkSmRxR2MtM0pMN3hRbmpzYVFUSTdPV1lOUjZrVW5ORzh0Y3ZGU1FmaThMeG14Q28zZ0ZKMFI1dVRUVDJtMWxuT1gw?oc=5",
+      "pubDate": "2026-12-09T15:32:08.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "Canada Revenue Agency moves to reduce common tax irritants for small businesses",
@@ -104,22 +120,6 @@
       "pubDate": "2026-12-07T23:49:08.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "Unlocking Potential: A One Agency Perspective for 2028-29",
-      "outlet": "Canada.ca",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMDNkSWNhbk0yMmtJY0pPYzZmSEtYenNHajJZdlhuMWJKMU9VaVAyeHBGbVlMRFJJbUxxaHVyaDYtdnZKam1lbnVMUVQybVNheG1HLURsOTFhQjVOM3RRM2FiMy1aUDRxS1AzdUxEcXdzYi1wNDZVLXBIY0lQb1JYdGVBUFZ2bTNKYWoxeS1oLVpyZkNQQVJFS0RmcGloak05SjAtSjRDMXpEMnc?oc=5",
-      "pubDate": "2026-12-07T15:41:57.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
-      "title": "Canada's unemployment rate falls to 6.4 per cent",
-      "outlet": "Canadian HR Reporter",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckZkNWd4N2tqd0hjWHJzc2oxRzd0OHB3Y0lfWWloLUdDZWtxMTR4aWlVYXBYR1JsbzdQMnhvS0tMaW45bC1FcFVYLXlmblBFc25GM3JUUVdyOHNBREp3SkcwX0FpX2tHejJiS011Ri1Od0I0TXJhM3dUbk0tN0VoTUxYeTIwWkd3eThscm1SOHdYNXBIS0VWN25vYlNscHdaZ2F6NXVDTXdfR3RnNDI4R242OXZ1dHEt?oc=5",
-      "pubDate": "2026-12-04T19:21:34.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
     }
   ]
 }
