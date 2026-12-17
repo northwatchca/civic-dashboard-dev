@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T04:12:16.681Z",
+  "updated": "2026-12-17T11:23:38.993Z",
   "items": [
+    {
+      "title": "Ontario, Alberta Pitch Cross-Canada Oil Pipeline to Ease US Reliance",
+      "outlet": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVpjS0o1TTNHSnd4TE5jbjc3RmM2V293c1ZWRWZCTUp1NV9pQk43TFAwYTB5UTU1T2ZPUVUxLXNlZS1wU1Z6M1czVC1lOHNwalYwR1V6QTlfSWlpTG50WUlHWXNuNWc2V2J1X3pCbFc2LVJ4OXA1TjZnLUlzXzIxSlFVQUFKS3FnazJQLXZ0Z253Y2hVSVFGdV9hOXRBU0E?oc=5",
+      "pubDate": "2026-12-17T08:48:55.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
     {
       "title": "The CRA Confirmed the 2027 TFSA Limit: Here’s How I’d Invest Every Dollar",
       "outlet": "The Globe and Mail",
@@ -26,6 +34,14 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
+      "title": "EDGE OF SOMETHING REALLY BIG: Canadian Pipeline Industry Seen on ‘Edge of Something Really Big’ as More Projects Advance - VARCOE",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUTliWXRBVFQ2M3RXRzBxQzZfOENwUnBsS25PU3RpbFBMRERPNHl6elVrNlRDa2l1TjlmS0dhMEw2dHo4cnYzVWZGbFp3R3FTd3ljclE2dW9vUldSams2cjZhdDlRMnQ3RU1NUkZyNTdVbDZ1T1JYcE5pZHY2R29tVDNCTGtFYVdwTkQwS240VVF1eGlRTFQtLXJoUmpObHBtZWRFWGktRXpPdWtDSk50dG81bFllRko2dkE?oc=5",
+      "pubDate": "2026-12-16T22:30:16.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
       "title": "Population growth slowed in Q3: Statistics Canada",
       "outlet": "Advisor.ca",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM09NMFd4N1BNWUFiT0RpaDB0MnV4cE9HRXlkNlJuaWxDcE5nUjRrRzFhbGNsQXhOb0lsLUZGSkF5T0ZHZm1OT2Y5elhsTVhBampZSkIzTDZSUVhSVm1TbkJRUy13UXczeGVmV2xkYzRFODdOQmJjRmhCRDExLXRxNy1pUF8wNG4yUXh1RzdFWHotbXJtZmNFWUNJT0pIVHNCUVE?oc=5",
@@ -34,28 +50,12 @@
       "categoryLabel": "Demographics"
     },
     {
-      "title": "The digital transformation of everything - How digital technology adoption is driving productivity, growth, and innovation: Erik Henningsmoen",
-      "outlet": "The Macdonald-Laurier Institute",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcHRRb204MVl4ajAxdlRWb3YtbkQ2ZkVJRFcxYk95YnVrTFpzN1lNM1RrRUlrU1l4dHRlLUl1dlJ6Vy0wY3RtTWpEeF9DYjM3N1drUUVwZVFtSWlpM2pWUEg0M1ZMMHU5UHlrMmVwdW8zOWFSUXZMNGJIcGMyS2VDdmFCbXo5ck9VSU9wNnQ1cTJVNUItdFl1N1RGbmRRaU9KVWotRmwxYm1FMDRkYnRqVmloWlN2dC1yajBYc1RCOHYwUW9fNkR0THhtZWF3eWVpU19RSjR0V0NWOW12RncxYzVUUFJZVDZ3Yk9UR2ZHQ2xEMUN1REpQZA?oc=5",
-      "pubDate": "2026-12-16T19:28:46.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
       "title": "Canada just saw its 2nd slowest population growth for a 3rd quarter",
       "outlet": "Global News",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5OT0NYWjNsS0FUS2NXd3F0aHNrX3ljbmtYaTI0a2hSVUFTYmZINHJnNW5kU3hEV1RXM1pVR1d2VzZ5Tmd6VEFWMzJ5UVJMdTFQQ0VjUG5KT3BJbGtWYmNPM1JYaHIxd3ZLTFoxMGZHTGZod0ZNRGlTcQ?oc=5",
       "pubDate": "2026-12-16T16:11:04.000Z",
       "category": "demographics",
       "categoryLabel": "Demographics"
-    },
-    {
-      "title": "THE OTHER SIDE OF THE PIPELINE: It Goes Both Ways - Canada Needs U.S. Oil and Gas Too",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXNzV0dtelFESGpwckF2cGp4R0RQZHh6eVQ4aWVLMlpTQjBGRnVCZlhqSDVWSTg4WGZ0SzhmMHBjZHk4NUVISU01SWV6eEZ1NklQdkFxekYzTFd0ZFQ5SmxIOWFWT292aHpja2pVZEJ6OXJPT3dHTnktS3RXcWNtY0Y1SEpwZ1ZxNFktaERCckVNUlkwRTZkNQ?oc=5",
-      "pubDate": "2026-12-16T15:46:34.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
     },
     {
       "title": "Canada’s population growth slows to 0.1% as temporary resident count falls",
@@ -74,12 +74,12 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "Ontario, Alberta Pitch Cross-Canada Oil Pipeline to Ease US Reliance",
-      "outlet": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVpjS0o1TTNHSnd4TE5jbjc3RmM2V293c1ZWRWZCTUp1NV9pQk43TFAwYTB5UTU1T2ZPUVUxLXNlZS1wU1Z6M1czVC1lOHNwalYwR1V6QTlfSWlpTG50WUlHWXNuNWc2V2J1X3pCbFc2LVJ4OXA1TjZnLUlzXzIxSlFVQUFKS3FnazJQLXZ0Z253Y2hVSVFGdV9hOXRBU0E?oc=5",
-      "pubDate": "2026-12-15T22:52:29.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
+      "title": "12 people charged with fraud and money laundering connected to pandemic-era subsidy program",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUU0weXJvRGEtZjlLNXk2YXpzbkpzbF9HMFFPY2ZBSjk5dDR4aG5Id1pxM0VhalptRWI5RUpDV0tkMTFFUF9aRXRHQ0VzQkdMR2hHUVJ3bzlnWnFEQ1hZX3hfTy0xWVJBdTU1c0F5NWlRU0NPZWZGQzZuangxX0hWazJGbU1BY18xbjZEOW52Qy1ndw?oc=5",
+      "pubDate": "2026-12-15T23:57:24.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     },
     {
       "title": "Crypto Capital Gains vs Business Income In Canada: CRA Rules For 2026",
@@ -106,12 +106,12 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "PSAC-UTE announces strike votes for 32,000 public service workers at CRA",
-      "outlet": "Public Service Alliance of Canada",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hN3kwMTg3MExLV2Z0bk45T1B4R3ZoUlpyaVZnNDRHaXJ1Tzd1Q0FSVk1PcnNrXzdPTDFPWVYzQm1kQ0NPQ1BZdHhjRTdqX3Z2YW5yNWRIR2lTdnBfRm1JQTVuZWlKWnR0LWxTWHZaN3V4WE0?oc=5",
-      "pubDate": "2026-12-10T20:03:57.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
+      "title": "Paul Martin, the deficit-slaying Canadian prime minister, dies at 88",
+      "outlet": "Politico",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDUyVUdZZEExQVY4OUxTNThKNkM1MFl3SF9fYU8tdHY1aklTZmF4THFPV29hUXlfYjhHMjc2VGdlWG53Q25Hbmt1LXpBTmkzWGVoY1pYWVduLXZTS0doOHNiNDEwR1VWTVF5YVdoQ2NUVk5WUXZ2VTZ6b19FOVZVME9faGJxbktTbFg0eXBmbDBkQQ?oc=5",
+      "pubDate": "2026-12-14T02:29:00.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
