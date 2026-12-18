@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-18T19:25:32.899Z",
+  "updated": "2026-12-18T23:16:28.759Z",
   "items": [
+    {
+      "title": "Bond yields yo-yo, mortgage rates chill",
+      "outlet": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGNIUjNvMk1GUFJmNVJwcFF4UHk0dVFINk1mXy1UTHdRZFpHRGt6bHNENWtSNk01Z1pFczhrRXNoQ3dMT29HUDAwMF9hY0RJVklWLUhEOFdrZERVZDRzQVNhZXhJSXE1VjB2NVMzbTY2cWVYYWgwMlZJM25rU2xzNQ?oc=5",
+      "pubDate": "2026-12-18T21:08:40.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "CRA’s enhanced audit powers: What taxpayers need to know",
+      "outlet": "kpmg.com",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpM0JDLTI1THVtWVJIWTR4aVp5NG1vQXNmc1IxVDMwLW5KQXBYYldkSjA2SUJCaUx4dzZmYW0yb3dTS2RlTGRWN1NNRkdJWmF2OHZEQ3I4YzlmZm01Y1Rob09iSnpBVW5pVExPSHlyMEF1S0drM0tuYzNB?oc=5",
+      "pubDate": "2026-12-18T20:58:50.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "China’s Rongsheng Weighs Alberta-to-B.C. Pipeline Oil Supply Pact",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjIxU2g3RldDdU84S0ZjUER4dUNqaEF3V21iRnVXUFZ5WHNJa0hYcFYyek0tNlBrbDUtZklTTllPQWZLMDBuLW80NVRwS2tIUl83STJjcjVsendmcUI1SzFHSUw4NUJMeVBGZ0NxSjV4WEp5STIxdXFhdTZUQTNCSzVqMFkwQ1ZlUGdWTzRIRHRHR0VDMXdVVw?oc=5",
+      "pubDate": "2026-12-18T19:02:59.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
     {
       "title": "Canadian dollar heads for weekly decline as interest-rate divergence weighs",
       "outlet": "Reuters",
@@ -10,12 +34,20 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "Canada Retirement Bond Investing: Balancing Income With Interest-Rate Risk",
-      "outlet": "kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS1RxTV9MSHVIOHh3S3JENHlhbmJmYTI1Uld5N3VMeFAxdXh4X2psQUg3a1A3QmtfaUh4V0d2TTYxaG5KbElFRXZ0WjJzNzhIQXpOdHJmaTUwckpVTU1Xa1dzY1pNLW1oZ0cwZ29RUVlRT19TQXNBeXhmcmpqcmZyS3VXa1BBb3FyUlVFUFVPbHJVYWRBbjNiMzZuVno4WERIVHM4S3JybWs1cl9RckF0TFBxdjZ5OXdYS19scUlnZw?oc=5",
-      "pubDate": "2026-12-18T14:26:00.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
+      "title": "Voluntary Paid-Up Capital Reduction In Canada: CRA Ruling 2025-1076711R3 And The Modernized GAAR",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOalczUU5UalJQQng0MkVoY0xITHpmUGpybUNIWEE5U2FWMGtsdTZkY2dHcExiUEF0QkN6Y3h0cExyOGdRT1NhbTEwMEZTMVVDd0ViYkhaTkJDRnV4QXNKRV9DLWt3a1B0YmtuNXVHN1ltMmZEWWVTeE9SUmhpWTlkUUtqS25telREWVRKWmVfQkdGNnR1eUwwYTJCVC1EUEtUOTZ4RVlWWnJzSWxLb2p1UnZkLVY4aS01QUxpd3pSY0hJTjZ1OS1zT1Z5Y1VqMmgxVDNzTmNzb2ZLWUkw?oc=5",
+      "pubDate": "2026-12-18T17:59:54.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Canadian economy stabilizes in October, but Q4 momentum looks soft",
+      "outlet": "RBC",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYklHbDZKWE5zVDRGTGphcTdjeGZxRFJmMWlPR2MtUDRYcFlwOGN4NXlRTzh1emllRmlOeTBab2k3SzFSckF2NkJWd2ZFZC02NTF6ZzlyeHRXR01IRTlqWE91enBPUW9VZVZOdkota2tlcDk5RjFEd0lFVi1URUVVQjdQaE00NFZyMlFqOEpHYmVxWjdqX05YbmxGa25ILVhUODh3UlpNTllaVUJneGQ2TFpkWE1GLTA?oc=5",
+      "pubDate": "2026-12-18T15:12:57.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
@@ -32,22 +64,6 @@
       "pubDate": "2026-12-18T10:06:38.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "THE OTHER SIDE OF THE PIPELINE: It Goes Both Ways - Canada Needs U.S. Oil and Gas Too",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMXNzV0dtelFESGpwckF2cGp4R0RQZHh6eVQ4aWVLMlpTQjBGRnVCZlhqSDVWSTg4WGZ0SzhmMHBjZHk4NUVISU01SWV6eEZ1NklQdkFxekYzTFd0ZFQ5SmxIOWFWT292aHpja2pVZEJ6OXJPT3dHTnktS3RXcWNtY0Y1SEpwZ1ZxNFktaERCckVNUlkwRTZkNQ?oc=5",
-      "pubDate": "2026-12-18T07:12:33.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "Am I eligible for the new Canada Groceries and Essentials Benefit?",
-      "outlet": "Toronto.com",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdl9McmhBRGlmVkd6MDRHSUNaR05Cc1hjLVAyUTBiTHZCbEFQSWxOTGFhM0s4QWhsUnh3dlRqT05FcFc1VG1VQlV0TEZYZFU2NldfM3piSGJxT0duVGo4VFFNQ21lZjR6NkFLeU9tTW1PcVBNSXgtbXN2ZXJXOHQ4V2lGa0luMGx0U2g3QThXMlVQTmtyS2UtYWo4TUU1Wk9YdEJua0E1N1piQ1g5YXZBbkdKd3VhdV9WbmdCeFQ5bngzUFFKRUtZ?oc=5",
-      "pubDate": "2026-12-18T03:23:44.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
     },
     {
       "title": "New Brunswick's population growth outpacing Canada, StatCan says",
@@ -90,14 +106,6 @@
       "categoryLabel": "Demographics"
     },
     {
-      "title": "Crypto Capital Gains vs Business Income In Canada: CRA Rules For 2026",
-      "outlet": "Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYkNYdTFXeG9CNEpqM2JULWRHU0tQOVNQaGcwWVZwa0ZzbG1mdEFEdFg5LU5MTmtyemJWNW9JaTJfWERFQXFIOHNpbFIwQVQxd3gtRmxOM3pYZkFjUHFjVkJLcGhGbGhHMWk4cmoxMlY4eFMyakNSWGR0bXgtc291dkdTRHlUYWt4UHhUMm5ieHF5ZjcxZ0VyYVF3UERreE1QZDNqdHY0RmxHUkdVbjJRMGl6aUZUd1lk?oc=5",
-      "pubDate": "2026-12-15T18:08:56.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
       "title": "Understanding permanent residence numbers in Canada",
       "outlet": "Canada.ca",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWmU3T2toc0gxdDkwdnByMHIwOFJSNG5UMUNVUVhSMVNnU3BnMVMwa0hHa0xsNUc4SEJXVm5ncklqbVZ1MlRaV2dhUG9OdHFOYTZSWWF5REFGSDFZUzBBYXh3UDN3MnVjVExMdzNJOFRoSF9jNTcybHFHVDIwa2RIbVltc3pjMlp3UFhQWGNhTXExaVgzSG5pcFNjMEFlZmVxMGZKb1U4VVBnbXdjNjFjS256VWl1Rm1yUE5CcDF6WGNnZ1VDNnpBOGhXNE5VRmt1dTRTaGE2NGdvVlJ4ZEJ1M2UtUHI?oc=5",
@@ -112,14 +120,6 @@
       "pubDate": "2026-12-07T08:00:00.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
-      "outlet": "CBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTJucFZHbTRZMW1fMHMxdzNWVXViOWdQdV9mMUFtcUZTdVRWeFBQNGpVRi10U2ZvV2o0Zlptcjlwc2UwZjZZYzJJMEVvc1FKcm1IVEcwcXczam5pRndXUGV2dGRNVERvN3gzeDV0ZXBKamkxakVVV0hvQzBUVDZmWTNB?oc=5",
-      "pubDate": "2026-12-04T08:00:00.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
     }
   ]
 }
