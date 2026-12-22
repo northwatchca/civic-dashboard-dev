@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-22T01:08:49.962Z",
+  "updated": "2026-12-22T08:19:24.510Z",
   "items": [
+    {
+      "title": "Government is growing in Canada, but productivity just keeps falling",
+      "outlet": "The Hub | More Signal. Less Noise.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaXppTUlRaDZHZS1SRURVYnBEdUhvNlIxekVjclZ1dDkzZGdWQ2V4ZThJT1Y1OTdHUEdwVlBRSHMzdEZjMld2allWSFQ5MnhONDhPTEdjNW5iMmh5U0NpeElCYnVxaTJ4MFlsWVp1WWwzZTh0TWZ6aGFnQ0d2M093d2JaNXR3Y3F1V3hnRW5VNjVmVTZNT0ExWm5kb29kQQ?oc=5",
+      "pubDate": "2026-12-22T08:00:03.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "Canada population growth slows amid record outflow of temporary residents",
+      "outlet": "Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa3J0dzJGNTRqZUpwT05wUG50OVkxLTdfMEdyQ0s2cU5qRlk1OXBMQks4NzhVMnVKVHY3ekpuZTFCTnFZVWlaaE9XdW4wcklZVkplM1BOS2JjeHNRWlF1WUJuSGJ6QWhTRlQ4dHBld1RSOUhENy1WT1N6VGVoVWRpejhZV3pURHUzaFdsVU5RaXVEaEdIQmpZLUZaU3g2bU9YeGI1UDkyYktiMTdDT3hLLUJnal8zM19POGtoeVZ0N1lXcU9hdmdKNzE4VEg3QVNxT0E?oc=5",
+      "pubDate": "2026-12-22T06:18:29.000Z",
+      "category": "demographics",
+      "categoryLabel": "Demographics"
+    },
     {
       "title": "Gitga’at partnership lands LNG Canada Phase 2 contract",
       "outlet": "Terrace Standard",
@@ -10,18 +26,10 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "CRA fixes the late tax interest rate in Canada at 7% during the first quarter of 2027",
-      "outlet": "arabcanadanews.ca",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR3BKNXRTRXNiUGhWajNPdno3Ni1acjFfWDVnZ3IxUFN4VkJMWFNPa2dFQ3dWVjlEdkxRdTc2dEcwamlFYl9CekpTRW5aNi15T2lPMXRTUnZTcWdoaWowcXFUUlZ4aFhEeUh4TVVaU19Pem5reVBrc1BLTlBFeTZoWmNWQVhYUHpONE5IUF9tcUpNSE1MckFCcUV4bng4bk5oUkVHdmU0QTJGbm5BcXFaeWRTbkg3cHo3c0k4eWtB?oc=5",
-      "pubDate": "2026-12-21T12:47:05.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "COMMENTARY: West Coast Pipeline Designated in National Interest—But Canada’s Burdensome Regulatory Process Remains",
+      "title": "China’s Rongsheng Weighs Alberta-to-B.C. Pipeline Oil Supply Pact",
       "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY2VnMTBWZ0JKTktjUmhvWWVoZVk3aEZLUlNEM0trQXZQWTFhak9LMkpkVDY5TFNyVkRpOVJjVkpHdDBjZGs5Rl8yYWtrY2NiUE1pclQ1VUxQQ2Q5QlZlcGI3SHk3cl80SUxROHJrOUhEMnFJc2VUem5OcTRyYzVJVGRSeUVURVJFcDZKWEVjSHZYS0pkR0pnYU5ReXFUMVNtQ0djZEtxWXdSZ0V1cDVKYjVyOUlmME1sakt2T3plRlpTckVKSGg1VWg2TFZzaldDLXAwQzhmN29GQQ?oc=5",
-      "pubDate": "2026-12-21T12:36:22.000Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZjIxU2g3RldDdU84S0ZjUER4dUNqaEF3V21iRnVXUFZ5WHNJa0hYcFYyek0tNlBrbDUtZklTTllPQWZLMDBuLW80NVRwS2tIUl83STJjcjVsendmcUI1SzFHSUw4NUJMeVBGZ0NxSjV4WEp5STIxdXFhdTZUQTNCSzVqMFkwQ1ZlUGdWTzRIRHRHR0VDMXdVVw?oc=5",
+      "pubDate": "2026-12-21T16:52:15.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
     },
@@ -34,28 +42,20 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "Canada’s LNG Exports to Hit New Levels – Resource Works",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTBmMHByOUlmc2ZzQXJPT3gtV0lxUU9hN3ozV050ZUQ5U1ZiakhKYWt6bk9nLWsxajRleEdERmd0cHppSHhzeDRuWmpiSDNzLUo5TkFRalpZV0Q0MVJkZlJrb2lzYUtQVkVYTlVJd0xTcUp0U0oyZ0MzX2FGd2hqdzRObnpPUnlJQWc?oc=5",
-      "pubDate": "2026-12-20T23:24:12.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Canada’s non-U.S. exports rise as work continues to diversify global trade",
-      "outlet": "Global News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uWEtFUDFQYmRXWnVJWkthN3hzaUdGN1NpcGFjUlZBcV9NY1JMTTh3U0U1ejFfR0FHTHR5aWdCR3F5a0hDaDdzUlExV284VHdPb1JwdjUyVjVITmZzU2Rfb1lobW55SzdUSDhsbldhZmJVLUJnMEpWOWJUTQ?oc=5",
-      "pubDate": "2026-12-20T14:19:08.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Ontario, Alberta Pitch Cross-Canada Oil Pipeline to Ease US Reliance",
-      "outlet": "EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVpjS0o1TTNHSnd4TE5jbjc3RmM2V293c1ZWRWZCTUp1NV9pQk43TFAwYTB5UTU1T2ZPUVUxLXNlZS1wU1Z6M1czVC1lOHNwalYwR1V6QTlfSWlpTG50WUlHWXNuNWc2V2J1X3pCbFc2LVJ4OXA1TjZnLUlzXzIxSlFVQUFKS3FnazJQLXZ0Z253Y2hVSVFGdV9hOXRBU0E?oc=5",
-      "pubDate": "2026-12-19T02:25:06.000Z",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "outlet": "BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVTVjbGFfb3dfM0Ntb3ZIVWdLYTVhSzFKSHlkWlZXVnZfUzl0T3FBSTZMNldIR01UdWRJTWFlNlZLUzlMZm43a1JxS3c5VElDb2MwSEVjcVBlMjg?oc=5",
+      "pubDate": "2026-12-21T00:28:22.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
+    },
+    {
+      "title": "Canada exports to non-U.S. countries soar, following efforts to diversify global trade",
+      "outlet": "CTV News",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS19remxQWXI3dHNMTFV5ck1teDUya21mX2RxU1N2S3dLQUNfTzlWOXhCZ3E1LTRhZ0trUWFwTGZRaGhUcTdkc2tBd2tjZVJWREtUbVQ2Y28zVENrSWdyU0JpX2E4dkE3dnBiSlJnZ3d0MWdwWm9ZYnVtV20ySXlSNFY3NmF5OVg0MVZuUVhYMVhIT3VBbU9vNEM2eW1VMi1hRW5meEJqUE1kVjZxd01DVHdKbFVPMlh5T1p1YWhOajNGTWE4SnYxa09BTU10dUxhamc?oc=5",
+      "pubDate": "2026-12-20T12:36:56.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "CRA’s enhanced audit powers: What taxpayers need to know",
@@ -90,14 +90,6 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "Canada’s population growth slows to 0.1% as temporary resident count falls",
-      "outlet": "The Hub | More Signal. Less Noise.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0ZqWW5USEpmRTFCTjkxYkFqellsaU1JWXpBZ2Y5Ul9NMV84TUpwMkJ3MEFuaVVRUHJPNEVxdXNiREE1SWtHOWdueENYWjA4QmktVTJUTGdUOUhaS3ZZQ283b0xVVUdmenNiS0E5V21MaHY3YkNYZXZ6OVFnUGtvVHhiQWF4QWt6dFMwYXpwUnQ1WC1XRWVTV1VRSGR2MXAyU1U1RQ?oc=5",
-      "pubDate": "2026-12-16T14:10:35.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
       "title": "Budget 2026",
       "outlet": "CPAC",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JeG95MlNWMHR1el9QdlMxVlJqbjJVRGtvT09fdklaR1gyRHFhTUlZa3ZPQVY2WjJ2bTd4MkM0MkZhNWNwM2g0TW5WMWRSVmxrakEwYWdR?oc=5",
@@ -112,6 +104,14 @@
       "pubDate": "2026-12-15T08:00:00.000Z",
       "category": "demographics",
       "categoryLabel": "Demographics"
+    },
+    {
+      "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
+      "outlet": "Financial Post",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZTb2V1enU1anhKNjdWWmw4d3JXUFB4bnl4XzVtcWRfNEktY01tTlc0MzE0ZTlkc0xrTU9RNFlJaUd4OFFpTk5PLTZINnZCRmRpSGw4UlRJcFR5cWtkbTBNTkZIOUdoMmxCNlZzUTRSeVBnb0l5ZnpJQkM3cWxzc0p6S2dpU29ubXlRZFVrVXZlNkVzVlE?oc=5",
+      "pubDate": "2026-12-11T08:00:00.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
     },
     {
       "title": "The CRA responds to questions from Canada’s CPAs",
