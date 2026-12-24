@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-24T02:08:32.665Z",
+  "updated": "2026-12-24T09:43:20.709Z",
   "items": [
+    {
+      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
+      "pubDate": "2026-12-24T05:25:46.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
     {
       "title": "Under IRCC rules, permanent residents who spend less than two years in Canada over five years can lose their status",
       "outlet": "El Cronista",
@@ -34,18 +42,10 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "$15.90 minimum wage not enough to make ends meet, N.B. government review hears",
-      "outlet": "CTV News",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT01kN1ZGZE9hMWFYS2RHWTRNblIwaEdxNWZheGF4QW01ejVQYzFtQUd2ZU1XR0Q5eU5EYTJSLW9qYlFVbkNGdnZiUzNBaG90QjhBME9nUVN3a2hJQTdHU2NnYktTTlZxX2s2X0tzbVpBMjlPX3pNUDVUWE9DbkFXVE5sYTZieHZ3NE9YZ3dJdGFESTJaU3JOVklwSExrSFFyUmY1blJKRjB4VUNJWFN1YnZYMmNQeWdHaVZvQlJGWWYwOVNaUzdB?oc=5",
-      "pubDate": "2026-12-23T19:59:13.000Z",
-      "category": "labour-inequality",
-      "categoryLabel": "Labour & Inequality"
-    },
-    {
-      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada’s forecast",
-      "outlet": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTGlXSGlFc2NybDg0b3k5RGstZlQ2M1QzcjB6djRuSDZqNHgwMXVHRHJkMHo3ZWNxYlFOVTdNc0RRSDV0TFhaRjJ0cG9fUC1nSmlUVzB5MVpmRUhFcGlDeWhkVklsdTY5MlB0eFRVSXUxOWN0RlJlQmhnaHdfZUd2VHVJMVVSSmlZWmN4b0swZzBWUTZub01rRHdESmZQS1BJcXg1Z2tqeGlyV1F0RlFwREpJYlk4SDd5b24xZWUyLWRna18yREcteXkzZ1dBOHNTc3c?oc=5",
-      "pubDate": "2026-12-23T17:30:19.000Z",
+      "title": "Canada's GDP edges higher but what do economists have to say?",
+      "outlet": "Wealth Professional",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSkY2YjlPTGY5RHpoWU43YjQ4ZUJBcFlJN0dzb0xyOGtHVEVBQ0V3NFZuTGIyTjBjN3BFUnE3YVJQRFdQR0JjUDlwRVFPY0tMMXRycDFzajg0V1RyajdPNVlOdG1qcXpPYUZCNm9qZzNyZC1SdVI1ekhrOWZaRTgxV29md29WVFZENnlUcVVlZUREbWlScnlfTllmU3dKbkg1SzRJRzI4MTh5OTBwel84R3RfZ0htekRVanhv?oc=5",
+      "pubDate": "2026-12-23T17:46:52.000Z",
       "category": "economy",
       "categoryLabel": "Economy & Productivity"
     },
@@ -72,14 +72,6 @@
       "pubDate": "2026-12-22T18:53:40.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "ANALYSIS | Canada's economy likely bounced back in October | CBC News",
-      "outlet": "CBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EUkpzRF9TZzBhOGhkWHNaNTF3aW5fcTZ3Mkc3MURhM01OdGExbVdzX1lXenVPOVYtamRGdEgtcGNzb3E3QmV3MFF4S2JiR24xTnJKOWxxOEFjYmNzUlEydkdhNWFGblVNXzRPajI5ckNQbXFYUldtVFVLcw?oc=5",
-      "pubDate": "2026-12-21T09:08:10.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
@@ -120,6 +112,14 @@
       "pubDate": "2026-12-15T08:00:00.000Z",
       "category": "demographics",
       "categoryLabel": "Demographics"
+    },
+    {
+      "title": "The CRA responds to questions from Canada’s CPAs",
+      "outlet": "CPA Canada",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbHJCanUtanhFbV9SUGVVVXNXTzZ1ODNJQm16ejcxNVREcUlVVmtCNmRTR3VfaE56LXVQNWtlQ3lyZ3hXX0c4MzBCZXVMQmlqU190Q1lTdzItRVRReVlqNkFiNEdCbWh4QUE?oc=5",
+      "pubDate": "2026-12-07T08:00:00.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
     }
   ]
 }
