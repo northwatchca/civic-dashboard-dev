@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26T15:27:13.563Z",
+  "updated": "2026-12-26T19:51:26.949Z",
   "items": [
     {
-      "title": "Canadians may be missing a 3% income-splitting window. Rate hikes could close it in 2027",
+      "title": "‘Every interest-rate decision is live’: Macklem on monetary policy in a volatile world",
+      "outlet": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWxSazJVVG9KV0MyUGlLN1BVYUVybzU2UlE1LWFOem1na0t6SXgwSDZmRjhKUFk5SmEzajUyOGZGVlJGNk8tSjhrZjVaMU5FT1Q3WGs5VnUyOHlfQUNjbjdhNmFlMlQxMVdST2huWjR2RUFIZy11ZGRQZlQ2ajJrVENRMWZMMnFfazZaM1JoV3BxZEJRaTF3VDI1T01zSkpSdzNqRl8tME1QZV9xS3FUOTZSdw?oc=5",
+      "pubDate": "2026-12-26T12:00:00.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "CRA's 3% prescribed rate may rise in 2027",
       "outlet": "Money.ca",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wa2tidlQxWE5QZS1rXy1qeVhhV2JycTBQZUFpa1R5SHEzVUJWQjhvSXhZNHVWc1YwYkZfenlhVkx6d1RtY2xGLUxQcmVhT1dacjl6cjJXNm5ib2ZBVXItUm1NdjhFYVVENnR6cTc3UkFrc19DMG93RkFDSUw?oc=5",
       "pubDate": "2026-12-26T11:30:15.000Z",
@@ -34,14 +42,6 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "The Fiscal Monitor - October 2026",
-      "outlet": "Canada.ca",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTh6MHlEUi1QZEFDQ3o5QUh1WkFnN2E4SVBid2hBM2k0dDZTN29oUlllR2E3VTFYWERHYlNDX3g3aU81eVB2eFRnQVNfc2hvQi0xcUYwc0RoREZ5THlSaVJJOS1MQzlJelVKVDgyT0JaUFNsWVFvaGlVYXdVNHFDU2ZEeUJjSUhuQ0pPZ2tZRlktckU4V201bA?oc=5",
-      "pubDate": "2026-12-24T17:29:17.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
       "title": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
       "outlet": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
@@ -56,14 +56,6 @@
       "pubDate": "2026-12-24T12:03:03.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
-    },
-    {
-      "title": "Under IRCC rules, permanent residents who spend less than two years in Canada over five years can lose their status",
-      "outlet": "El Cronista",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTVZpbFFFWGl2UDZ4cHdDSzhFX1VVY3NQa0oxVjJSd1hVMGJwOHF4a2E1ajFLYmcyVUNKOWIwMFdoQTRLMXRaS1lVajJJdEQ1VWVZclpZay15YjdwUFNPZXJWQUg5Mm9tdFRFcmZkRUpxY3Zoc3U3RFR6Tl9sVXZWN0wwR05DX1VHVWxOLWstT3JOR3A2LVRRUWRGZEdtQklGdm83dnhEbld6dXVFeDNUQ3d5bHFTRjB0VWhmeDh2TERCSlRaYUg0VnVnVTBsNXp6VWt0eFh6bWMxWXFqUnVxSEZ6WHE?oc=5",
-      "pubDate": "2026-12-23T22:36:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
     },
     {
       "title": "Canadian economy edges higher in October but Q4 momentum remains soft",
@@ -98,28 +90,36 @@
       "categoryLabel": "Resources"
     },
     {
-      "title": "Canada’s population growth slows to 0.1% as temporary resident count falls",
-      "outlet": "The Hub | More Signal. Less Noise.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0ZqWW5USEpmRTFCTjkxYkFqellsaU1JWXpBZ2Y5Ul9NMV84TUpwMkJ3MEFuaVVRUHJPNEVxdXNiREE1SWtHOWdueENYWjA4QmktVTJUTGdUOUhaS3ZZQ283b0xVVUdmenNiS0E5V21MaHY3YkNYZXZ6OVFnUGtvVHhiQWF4QWt6dFMwYXpwUnQ1WC1XRWVTV1VRSGR2MXAyU1U1RQ?oc=5",
-      "pubDate": "2026-12-16T08:00:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
-      "title": "Understanding permanent residence numbers in Canada",
-      "outlet": "Canada.ca",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWmU3T2toc0gxdDkwdnByMHIwOFJSNG5UMUNVUVhSMVNnU3BnMVMwa0hHa0xsNUc4SEJXVm5ncklqbVZ1MlRaV2dhUG9OdHFOYTZSWWF5REFGSDFZUzBBYXh3UDN3MnVjVExMdzNJOFRoSF9jNTcybHFHVDIwa2RIbVltc3pjMlp3UFhQWGNhTXExaVgzSG5pcFNjMEFlZmVxMGZKb1U4VVBnbXdjNjFjS256VWl1Rm1yUE5CcDF6WGNnZ1VDNnpBOGhXNE5VRmt1dTRTaGE2NGdvVlJ4ZEJ1M2UtUHI?oc=5",
-      "pubDate": "2026-12-15T08:00:00.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
       "title": "The CRA responds to questions from Canada’s CPAs",
       "outlet": "CPA Canada",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbHJCanUtanhFbV9SUGVVVXNXTzZ1ODNJQm16ejcxNVREcUlVVmtCNmRTR3VfaE56LXVQNWtlQ3lyZ3hXX0c4MzBCZXVMQmlqU190Q1lTdzItRVRReVlqNkFiNEdCbWh4QUE?oc=5",
       "pubDate": "2026-12-07T08:00:00.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Canadian teens score well on OECD tests, but sharp drops in reading, math raise concerns",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHl3ZWpPR2VkMjRWYkdNMW9nWXBGYXJObWhEMW8tS1hzVVBBdnZZYnc2NWtiZFdTbnRGY3Z5OUtMZ1dpTE43MzgtQ19RSFU1Y29velhQSTgtRlAtTWFab3Zpc1hfWnM1SC1yYXYzbDhfT0FVMzNFM05CWDBoaWY0LTVR?oc=5",
+      "pubDate": "2026-09-11T07:00:00.000Z",
+      "category": "social-fabric",
+      "categoryLabel": "Social Fabric"
+    },
+    {
+      "title": "Canada’s PISA scores hit record lows. Don’t let rankings drive reform",
+      "outlet": "Policy Options",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ldG5QcEJFaXl6cWNZT1dkdDlTaE5CcjU2SVkxemh2a1Vib1JMRkNQZjVRMVVycmtfYzlEZEZ2SEZQcjRpTFRySXZlQVFWM2FuWUxZNkQ5YnB0VkM1NU9TRWlGb0xJZkprM1E?oc=5",
+      "pubDate": "2026-09-11T07:00:00.000Z",
+      "category": "social-fabric",
+      "categoryLabel": "Social Fabric"
+    },
+    {
+      "title": "Social trust in Canada and the USA",
+      "outlet": "Environics Institute for Survey Research",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02TGdrQkVGbEVYeFpFRmhaenBZQnRwRWU3bW5fRGkyX3JlbmJaUUxPTWtYZGFrSVBzVEd5dGZIZTVtZDQ2OFVac2JyT2kzUGlrbkhrUThlVzBGcG5tcHhBbmhycm13SzNGU2JtNU1YUlNHTnUtSWc?oc=5",
+      "pubDate": "2026-04-25T01:45:22.000Z",
+      "category": "social-fabric",
+      "categoryLabel": "Social Fabric"
     }
   ]
 }
