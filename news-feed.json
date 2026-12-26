@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-26T01:57:59.631Z",
+  "updated": "2026-12-26T08:14:55.139Z",
   "items": [
+    {
+      "title": "Ottawa’s deficit narrows to $11 billion over seven months, helped by pension accounting",
+      "outlet": "The Hub | More Signal. Less Noise.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNG9GbndvdDg1dmlfR0U4amh4UUYwRXFmb0UzQklIUTFMMHdoWGROdVpDenhlcDlEdk51azNXaU1UVXpXZDU2M3ZiZVUzcHZNaVhDU05BeTM4cS1FUm1lM0lTX3d1MzAwdGRoVjk3NTZLWktHcWNLNHpzUEt3VzhES0ZhR2JRRWRzLWtSdkpjczVoNFRNM2NWU2c0X2xyWE5KLXk5NFNCZG8zQURZdTQ1cllSZVg?oc=5",
+      "pubDate": "2026-12-26T05:15:42.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
     {
       "title": "Doubling Canadian oil exports and cutting income taxes could create 837,000 jobs",
       "outlet": "WestCentralOnline",
@@ -18,26 +26,10 @@
       "categoryLabel": "Taxes"
     },
     {
-      "title": "CRA tax rules on art and lucky finds",
-      "outlet": "Money.ca",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4eDY5WFhWTXZqbzBLdVdaaU5vTHZGdWplMXF2anhsRUtBMHZYUV9QTHhaTmN3V2w2R3NEZ0QwbzVkVm9yeXUzRWR4dGl5VDdlMEtoakU3cUF0YUVVUGR1ODlRMzN1UHl0M092bXhUT1QwRElw?oc=5",
-      "pubDate": "2026-12-25T10:35:04.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
       "title": "Ontario, Alberta Pitch Cross-Canada Oil Pipeline to Ease US Reliance",
       "outlet": "EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaVpjS0o1TTNHSnd4TE5jbjc3RmM2V293c1ZWRWZCTUp1NV9pQk43TFAwYTB5UTU1T2ZPUVUxLXNlZS1wU1Z6M1czVC1lOHNwalYwR1V6QTlfSWlpTG50WUlHWXNuNWc2V2J1X3pCbFc2LVJ4OXA1TjZnLUlzXzIxSlFVQUFKS3FnazJQLXZ0Z253Y2hVSVFGdV9hOXRBU0E?oc=5",
       "pubDate": "2026-12-25T09:09:57.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
-      "title": "These Two Calgary Pipeline Companies are Eyeing Growth as Profits Soar",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGFNQ041UXk1SURLRG1XUURHY1dkQWJpTzNTajBNTHAyeVQ1czdmdzVRbW5sN1Z3OU5UOHBBeDNnYkY2VHZDX2ZveUxGZHk4M00wTHJXN2RNeE13T1hCWnFuTEpYM0FEaEdCVEczRWozTzhzT0lmMmFCb1Y5S0E5ODFBR3pBQWQ4T2J4WVV0TmRabzh1b1hObUlyT2k1aXR6b1E?oc=5",
-      "pubDate": "2026-12-25T08:15:17.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
     },
@@ -50,20 +42,28 @@
       "categoryLabel": "Debt & Fiscal"
     },
     {
-      "title": "The Fiscal Monitor - October 2026",
-      "outlet": "Canada.ca",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTh6MHlEUi1QZEFDQ3o5QUh1WkFnN2E4SVBid2hBM2k0dDZTN29oUlllR2E3VTFYWERHYlNDX3g3aU81eVB2eFRnQVNfc2hvQi0xcUYwc0RoREZ5THlSaVJJOS1MQzlJelVKVDgyT0JaUFNsWVFvaGlVYXdVNHFDU2ZEeUJjSUhuQ0pPZ2tZRlktckU4V201bA?oc=5",
-      "pubDate": "2026-12-24T17:29:17.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
       "title": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
       "outlet": "Reuters",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
       "pubDate": "2026-12-24T16:27:56.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Canada Groceries and Essentials Benefit payments coming in January",
+      "outlet": "MoneySense",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ0JtekhDNXBJYXUxMGtqSFFRVXpvNDQ3TUxuZ2NYVGF2d3BUTGxXLWF5ZXA1b1k3aWFCczFVdTJNVE1sZlZ5aklLb2RqMWwyQXI0S1dPWl9NNXczc2VCeTRhbnJQbHBfUlA4d0hIQUhlWWtNVkZwb2lVOVhNRnZNa1dJWkhnY2ZCZVFaLVBtYw?oc=5",
+      "pubDate": "2026-12-24T12:03:03.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Top Five Reasons a New West Coast Oil Pipeline is in Canada’s National Interest",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUDQtZmI3SlNIdmR3RlNWYWdKWWlEZkNtTU5tNUFIVFFrbDdnRU9peUtPZGpWOVpvMGVYTE5EZlZFa3l5UE5tWjJna2RnbUxvRmdMb1o3NlhnbTV6dVkzNDZjWDcwelFnck9xWWlsZTBvX2k2UThpTTl6YWxCT2xweUxhMVhId1NyRGhLOENfS2Q5eVZxSzVzVnJFVlNPZ3BQWGFWLW9NX295dDlB?oc=5",
+      "pubDate": "2026-12-23T12:42:07.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
     },
     {
       "title": "Government is growing in Canada, but productivity just keeps falling",
@@ -93,14 +93,6 @@
       "title": "Canada’s population growth slows to 0.1% as temporary resident count falls",
       "outlet": "The Hub | More Signal. Less Noise.",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR0ZqWW5USEpmRTFCTjkxYkFqellsaU1JWXpBZ2Y5Ul9NMV84TUpwMkJ3MEFuaVVRUHJPNEVxdXNiREE1SWtHOWdueENYWjA4QmktVTJUTGdUOUhaS3ZZQ283b0xVVUdmenNiS0E5V21MaHY3YkNYZXZ6OVFnUGtvVHhiQWF4QWt6dFMwYXpwUnQ1WC1XRWVTV1VRSGR2MXAyU1U1RQ?oc=5",
-      "pubDate": "2026-12-16T14:10:35.000Z",
-      "category": "demographics",
-      "categoryLabel": "Demographics"
-    },
-    {
-      "title": "PEI Population Report Quarterly",
-      "outlet": "Government of Prince Edward Island",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbkdBSWhnTmVDRVlQdzh1SkF2dzlUbXk4YXJxN1duQXd5X0ZtTEJVajU4MjEwRlItUVpxX25OZnN1cjJjTVloRUhVUGpqc0RicktzNzB0NnJfN1JEZVFMREFOZ3ZWR28wQVBzamRZWVFFNUM1aUM3N2tDVllJMWg4cnE3bVE5SlZxeTlnSC13V0dEMzJjazdMZFJpalZSeUg1SmM1b0NDVGY0UQ?oc=5",
       "pubDate": "2026-12-16T08:00:00.000Z",
       "category": "demographics",
       "categoryLabel": "Demographics"
@@ -120,6 +112,14 @@
       "pubDate": "2026-12-07T08:00:00.000Z",
       "category": "taxes",
       "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November",
+      "outlet": "CBC",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTJucFZHbTRZMW1fMHMxdzNWVXViOWdQdV9mMUFtcUZTdVRWeFBQNGpVRi10U2ZvV2o0Zlptcjlwc2UwZjZZYzJJMEVvc1FKcm1IVEcwcXczam5pRndXUGV2dGRNVERvN3gzeDV0ZXBKamkxakVVV0hvQzBUVDZmWTNB?oc=5",
+      "pubDate": "2026-12-04T08:00:00.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
     }
   ]
 }
