@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-29T11:54:46.438Z",
+  "updated": "2026-12-29T19:29:37.011Z",
   "items": [
+    {
+      "title": "CRA ID Verification: Quebec Health Cards Aren't Accepted",
+      "outlet": "iPhone in Canada",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN0xQaE5LWmp1b0d4VWs2Y05ZeUlsR3ZfbXpHRnQ0cHdIZW1OVl9JN1VySFR6SjRZQlNxa19KS2xEYmZZa3pWUVVLMjJ1LUMyUHdld3lvaE1tTHZENmJsdFY4Rk85cldCQ3h1SkdKVTkxeVljTjZTYnRTRVNxMEI2M3U1WHY2V2NINUNKZXplWXY4N3M?oc=5",
+      "pubDate": "2026-12-29T18:47:01.000Z",
+      "category": "taxes",
+      "categoryLabel": "Taxes"
+    },
+    {
+      "title": "Housing and interest rate forecasts for 2027",
+      "outlet": "Canadian Mortgage Trends",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakVjM3dBa0s3cWhXM011OWowRjBjOXpwRmVpQTUzbGIzS2pCaE1BTEhNUEJzYW44VXZZTURua0dmRExRM2tKcjdST2hFcmExZUhEMUdKVjZPQ21Jakk0cmRxd1h2enA2dnkzel8zeWNYUkF6VFgtMEhNcm1NSEJlRmNmbTh2NTY4ekY3QjlfWmwwVjd6Tldz?oc=5",
+      "pubDate": "2026-12-29T16:10:38.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Federal Budget 2026: Expert Analysis From McCarthy Tétrault",
+      "outlet": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcG9ILXBySHMzZkxEVkE1TkJyZjduejlpbjZ4QUVzNkFfcGJhOTA4OVAxTFFmamxCWF9OWHZqRnRZY0V4d3BuZVB6RGh0MXYxekYyY0xZMURRck1VN05xYjNCdmRFSTQ0VDhXRVFiLXBtMmJlYzBzQVhIeDNsc3VNdlEyQndlc0xaSmJwVmd3bkdLakcxZ2doTGs2cjNHenMwQlRiVnpRVUx2TlZ1VzJLQ3lB?oc=5",
+      "pubDate": "2026-12-29T16:03:31.000Z",
+      "category": "debt-fiscal",
+      "categoryLabel": "Debt & Fiscal"
+    },
+    {
+      "title": "Survey Says: Canada’s Manufacturing Grew Modestly in 2025",
+      "outlet": "Advanced Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTWRqTTYxandFLW5Gdk1UempLRU9EbGVLbWhIRFlOb25jS1NMZ3E0NzV0cjhkRFl6dnl2dnptWWpidUdsZ2lOeUs0b01PN1MxakdpcUJWOXViMTh3MzBkREZIUWZfSVhOaC1RR1VEemc4M1ZwMnNzc2h6ZFhGTUFSU1pDZ1lkcWNwMnIzZlZJNzFoQmxzMzE5SVBhM3Y3X0ZXT1dXVmtoQTNfSjNaM19OME1lOENLMV9mWDdSeVAtbG5zVld5dE1zRmlzWE1jWDZHRGFkQldadEc2YkdERjd2eVVVTHp1Z243cEpOaFhDX1A5REU?oc=5",
+      "pubDate": "2026-12-29T14:00:00.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
+    {
+      "title": "CANADA’S NEXT OIL EXPORT WAVE: A Project-by-Project Look at Nearly Three Million Barrels a Day of Potential Pipeline Capacity",
+      "outlet": "EnergyNow",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaXBLZFBMNkw4TGZ4OC1McGwtaDQ3YmlXcHJVVVZQalgzeTZ4SVJNY21JcUFuMVRiaVhoODNZZk9nQm1LVi1YTEpJWUw1UU9ZaFItbGljY2ZyNHpRYmZreUJLM0FPNkhyYTZNMzZMN1Q3WW5TcHFZYTM2Y3RyVFNjWXB2Nzlmd1JrUm9pSzlDN1BOdHVYQUdUckREQmNQTEJTRkl1bHlVblFWTThCU0IxRVJuN3dNY2xSVGtnRUNRZzhTb2NrV2ttX21YZDlsVExoOHNqbmpjUHY5MDdPZWNud3BfMzNFeW5T?oc=5",
+      "pubDate": "2026-12-29T13:04:08.000Z",
+      "category": "resources",
+      "categoryLabel": "Resources"
+    },
+    {
+      "title": "Okanagan wine producer wants end to retaliatory tariffs after Canadian alcohol exports to the U.S. plummet",
+      "outlet": "Castanet",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT1h2QVZTMlYybG9DVFF4a3FlVm5Xdmk3MFVJTkxsMEpoLTI4RnZOZktQdEJfNVRmOXFFamdmbjkwZk5MRm9wOWZrU0RuOWZGeW00RkdiVDlwd09nQ2VyVk1yVWVCckM1N3FQZXM5LVk0Tms5dk9hYUlrakd4QlZtQlBtT1NhLXIxa3ZBcUR4aFROVVp1TnlRZDdkaVVQRlE2V1d6UzVBUmFfbmdQcnVtQ3lBMGQ2bFRBYjdNSEVNV1laNnQ3a2RaeVY2Z1hoN0NZTWtPMHp6X0FoMUxNUVFKWkh3MFZjTDZP?oc=5",
+      "pubDate": "2026-12-29T12:00:00.000Z",
+      "category": "economy",
+      "categoryLabel": "Economy & Productivity"
+    },
     {
       "title": "CRA reports revenue surge after crackdown on trucking companies’ use of self-employed drivers",
       "outlet": "The Globe and Mail",
@@ -18,28 +66,20 @@
       "categoryLabel": "Demographics"
     },
     {
-      "title": "Saving Canada from America — or itself?: Recent books argue Canada’s biggest problems are at home",
-      "outlet": "Canadian Affairs",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMlBFRk1oMVVab0FlYkxYRWtTX0Z4M3MtSThack5DR3FsdXpqUGpqVnAwdmRrVXZ6aThneDcyUVo2RVpnNDZzNFNteWNObUREQXFwWUh3X0NTbkJJM1RabHBlTW9LNTBjMDlTbFk2bXdubFN6R1Z4ZjF5TjBDUVhmc3R0ZnhsVGQxTERaazNvajg5am9UdjNrRXMzdVZBU00tcGNVR2FSX19iV3RpZnd1QXFtVDJKZFVWYjlMT3lEQzdPcHNPcGZ0VjZiUVFERlFtaHNB?oc=5",
-      "pubDate": "2026-12-29T10:00:00.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
-    },
-    {
-      "title": "Despite Pipeline Fight, B.C. and Alberta Agree on Push to Get Green Light for Two Big LNG Projects This Year",
-      "outlet": "EnergyNow",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGVkN3FKQUh2ckI1MWxleE1YZnh3R2tyTjZlb3ZFcVI0RXJlQW9KbGpaQW5aOEw5a185bm1tSW8yek1MT0k4dFRlcnh2OUx4UEhhcFNtUndFbFhSSWMtbzhhQzZBWVN2UmZMaFNvQ1UzTzZYZDBtYkg4RkJWQ083Nk4yOGpoS085Y2hGOHRlVzctR2UxWFdFT29yVXcyMnZ4a09yMnRtNGhJaU9FNktRekdIUTdyWmNKN3MydE5HdU92cmZ1dV9qVzRybVQwLXBrN0E?oc=5",
-      "pubDate": "2026-12-29T08:36:18.000Z",
-      "category": "resources",
-      "categoryLabel": "Resources"
-    },
-    {
       "title": "These Two Calgary Pipeline Companies are Eyeing Growth as Profits Soar",
       "outlet": "EnergyNow",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRGFNQ041UXk1SURLRG1XUURHY1dkQWJpTzNTajBNTHAyeVQ1czdmdzVRbW5sN1Z3OU5UOHBBeDNnYkY2VHZDX2ZveUxGZHk4M00wTHJXN2RNeE13T1hCWnFuTEpYM0FEaEdCVEczRWozTzhzT0lmMmFCb1Y5S0E5ODFBR3pBQWQ4T2J4WVV0TmRabzh1b1hObUlyT2k1aXR6b1E?oc=5",
       "pubDate": "2026-12-29T08:32:11.000Z",
       "category": "resources",
       "categoryLabel": "Resources"
+    },
+    {
+      "title": "Canadian Employment Insurance (EI) Payments Increased",
+      "outlet": "Turkville",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFFXY3p5ZDlVUHpyc3VOVDZPNlJGOFF0anpJT0NfbEVMUXdNeW43bnNUOGVyU3pRRURTSWVtcXN5TDJjTVdJQW1QN1I5dmFBZVBvRHdtcU53V0RtbEo3M2tpTGNUV0p4ejVFTi1PX3IzQWpQVTFsZG5WR2FndGN3NjVOOHJmM28?oc=5",
+      "pubDate": "2026-12-29T00:04:16.000Z",
+      "category": "labour-inequality",
+      "categoryLabel": "Labour & Inequality"
     },
     {
       "title": "Ontario, Alberta Pitch Cross-Canada Oil Pipeline to Ease US Reliance",
@@ -58,28 +98,12 @@
       "categoryLabel": "Economy & Productivity"
     },
     {
-      "title": "Canada’s budget deficit fell 40% from a year ago to $11B: finance ministry",
-      "outlet": "Global News",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qNGE0MlhhQ2s3b09vXzBzS3hSRTVaWEk0ZE1YUVpXMTN1ZHdZamhJMTdhZnhza0RDOVVoNi1XbThKSEpaQWw5V3VMRGRGMkttWTNJNjQzQ2ZwTUNBZjN5Wlp4dFJHLVlQVG05bFJDLU1Hdw?oc=5",
-      "pubDate": "2026-12-24T19:34:15.000Z",
+      "title": "The Fiscal Monitor - October 2026",
+      "outlet": "Canada.ca",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTh6MHlEUi1QZEFDQ3o5QUh1WkFnN2E4SVBid2hBM2k0dDZTN29oUlllR2E3VTFYWERHYlNDX3g3aU81eVB2eFRnQVNfc2hvQi0xcUYwc0RoREZ5THlSaVJJOS1MQzlJelVKVDgyT0JaUFNsWVFvaGlVYXdVNHFDU2ZEeUJjSUhuQ0pPZ2tZRlktckU4V201bA?oc=5",
+      "pubDate": "2026-12-24T17:29:17.000Z",
       "category": "debt-fiscal",
       "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion",
-      "outlet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
-      "pubDate": "2026-12-24T16:27:56.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "Economy rebounds in October but Q4 is tracking below Bank of Canada's forecast",
-      "outlet": "CBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11RHZMUFk2VGlKR0NSU19hRkdCVVFwTHNBaXVodHFuVEpjRml5YnZZUTJpVk9JNGg3T3czRm40NW9EQjB5NElCY0xISW84S21yWVdvM1R6MUY1X0UzVzFLWlFLbWtsYVE0eWxPbjVpUQ?oc=5",
-      "pubDate": "2026-12-24T05:25:46.000Z",
-      "category": "economy",
-      "categoryLabel": "Economy & Productivity"
     },
     {
       "title": "Canada’s population growth slows to 0.1% as temporary resident count falls",
@@ -96,30 +120,6 @@
       "pubDate": "2026-12-15T08:00:00.000Z",
       "category": "demographics",
       "categoryLabel": "Demographics"
-    },
-    {
-      "title": "Posthaste: Bank of Canada will hike interest rate to 3.5% by mid-2027, says Scotiabank",
-      "outlet": "Financial Post",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMDZTb2V1enU1anhKNjdWWmw4d3JXUFB4bnl4XzVtcWRfNEktY01tTlc0MzE0ZTlkc0xrTU9RNFlJaUd4OFFpTk5PLTZINnZCRmRpSGw4UlRJcFR5cWtkbTBNTkZIOUdoMmxCNlZzUTRSeVBnb0l5ZnpJQkM3cWxzc0p6S2dpU29ubXlRZFVrVXZlNkVzVlE?oc=5",
-      "pubDate": "2026-12-11T08:00:00.000Z",
-      "category": "debt-fiscal",
-      "categoryLabel": "Debt & Fiscal"
-    },
-    {
-      "title": "PSAC-UTE announces strike votes for 32,000 public service workers at CRA",
-      "outlet": "Public Service Alliance of Canada",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hN3kwMTg3MExLV2Z0bk45T1B4R3ZoUlpyaVZnNDRHaXJ1Tzd1Q0FSVk1PcnNrXzdPTDFPWVYzQm1kQ0NPQ1BZdHhjRTdqX3Z2YW5yNWRIR2lTdnBfRm1JQTVuZWlKWnR0LWxTWHZaN3V4WE0?oc=5",
-      "pubDate": "2026-12-10T08:00:00.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
-    },
-    {
-      "title": "The CRA responds to questions from Canada’s CPAs",
-      "outlet": "CPA Canada",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1IbHJCanUtanhFbV9SUGVVVXNXTzZ1ODNJQm16ejcxNVREcUlVVmtCNmRTR3VfaE56LXVQNWtlQ3lyZ3hXX0c4MzBCZXVMQmlqU190Q1lTdzItRVRReVlqNkFiNEdCbWh4QUE?oc=5",
-      "pubDate": "2026-12-07T08:00:00.000Z",
-      "category": "taxes",
-      "categoryLabel": "Taxes"
     }
   ]
 }
